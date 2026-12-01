@@ -1,0 +1,147 @@
+{
+  "slug": "feimao",
+  "rank": 4,
+  "name": "飞猫云",
+  "platformKey": "飞猫云",
+  "docName": "飞猫云",
+  "docNo": 3,
+  "tier": "梯队清晰的学生与大流量月付",
+  "tagline": "提供 ¥84/年学生版入门及最高 1TB 月付/永久大流量包，档位梯度简洁明了",
+  "shortLink": "/go/feimao/",
+  "reviewUrl": "/airport/reviews/feimao/",
+  "aff": {
+    "id": "飞猫云-03",
+    "codeNumber": "03",
+    "inviteCode": "HB5AIgDE",
+    "url": "https://flycat1.flycatvipaff.cc/#/?code=HB5AIgDE",
+    "host": "flycat1.flycatvipaff.cc"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥25/月起，150GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 25,
+    "minMonthlyTrafficGb": 150,
+    "minAnnualCny": 84,
+    "minAnnualMonthlyEqCny": 7,
+    "minAnnualTrafficGb": 50,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 680,
+    "minOneTimeTrafficGb": 1024,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "学生群体与轻度年付用户",
+    "150GB–1TB 中高流量月付用户",
+    "需要单次 1TB 不限时流量包的用户"
+  ],
+  "highlights": [
+    "学生版 ¥84/年（折合 ¥7/月，50GB/月）",
+    "月付覆盖 150GB/300GB/600GB/1TB 四档",
+    "支持 1TB 不限时套餐（¥680）"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "学生版",
+      "priceText": "¥84 / 年付（折合 ¥7/月）",
+      "priceCny": 84,
+      "cycle": "annual",
+      "trafficText": "50GB/月",
+      "trafficGb": 50,
+      "reset": "每月重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "星耀版",
+      "priceText": "¥25 / 月付",
+      "priceCny": 25,
+      "cycle": "monthly",
+      "trafficText": "150GB/月",
+      "trafficGb": 150,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "星环版",
+      "priceText": "¥45 / 月付",
+      "priceCny": 45,
+      "cycle": "monthly",
+      "trafficText": "300GB/月",
+      "trafficGb": 300,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "银河版",
+      "priceText": "¥85 / 月付",
+      "priceCny": 85,
+      "cycle": "monthly",
+      "trafficText": "600GB/月",
+      "trafficGb": 600,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "宇宙版",
+      "priceText": "¥150 / 月付",
+      "priceCny": 150,
+      "cycle": "monthly",
+      "trafficText": "1.0TB/月",
+      "trafficGb": 1024,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "不限时套餐",
+      "priceText": "¥680 / one-time",
+      "priceCny": 680,
+      "cycle": "one-time",
+      "trafficText": "1.0TB",
+      "trafficGb": 1024,
+      "reset": "不自动重置（官方宣称支持付费重置，费用为原价 90%，约 ¥612）",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    }
+  ]
+}

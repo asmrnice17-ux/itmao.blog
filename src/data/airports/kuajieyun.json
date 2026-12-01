@@ -1,0 +1,134 @@
+{
+  "slug": "kuajieyun",
+  "rank": 11,
+  "name": "跨界云",
+  "platformKey": "跨界",
+  "docName": "跨界云",
+  "docNo": 9,
+  "tier": "高配额月付大流量优选",
+  "tagline": "中高端月付流量给足（330GB/830GB/1.8TB），适合大流量下载与高清影音",
+  "shortLink": "/go/kuajieyun/",
+  "reviewUrl": "/airport/reviews/kuajieyun/",
+  "aff": {
+    "id": "跨界-03",
+    "codeNumber": "03",
+    "inviteCode": "uiOsFqpo",
+    "url": "https://rabbit.kuajieaff.com/#/?code=uiOsFqpo",
+    "host": "rabbit.kuajieaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥20/月起，120GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 20,
+    "minMonthlyTrafficGb": 120,
+    "minAnnualCny": 96,
+    "minAnnualMonthlyEqCny": 8,
+    "minAnnualTrafficGb": 60,
+    "hasOneTimePlan": false,
+    "minOneTimeCny": null,
+    "minOneTimeTrafficGb": null,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "每月消耗 300GB–1.8TB 的重度流量用户",
+    "需要高单价流量比的月付人群",
+    "轻量年付日常用户"
+  ],
+  "highlights": [
+    "最高档无界版 ¥130/月提供 1.8TB 流量，单位流量成本突出",
+    "月付 ¥20/月 120GB 起，全系按购买日重置",
+    "年付版 ¥96/年（60GB/月）"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "跨界年付版",
+      "priceText": "¥96 / 年付（折合 ¥8/月）",
+      "priceCny": 96,
+      "cycle": "annual",
+      "trafficText": "60GB/月",
+      "trafficGb": 60,
+      "reset": "按购买日每月重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "轻云 Lite",
+      "priceText": "¥20 / 月付",
+      "priceCny": 20,
+      "cycle": "monthly",
+      "trafficText": "120GB/月",
+      "trafficGb": 120,
+      "reset": "按购买日每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "跃云 Leap",
+      "priceText": "¥40 / 月付",
+      "priceCny": 40,
+      "cycle": "monthly",
+      "trafficText": "330GB/月",
+      "trafficGb": 330,
+      "reset": "按购买日每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "凌云 Soar",
+      "priceText": "¥90 / 月付",
+      "priceCny": 90,
+      "cycle": "monthly",
+      "trafficText": "830GB/月",
+      "trafficGb": 830,
+      "reset": "按购买日每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "无界 Infinity",
+      "priceText": "¥130 / 月付",
+      "priceCny": 130,
+      "cycle": "monthly",
+      "trafficText": "1.8TB/月",
+      "trafficGb": 1843,
+      "reset": "按购买日每月重置",
+      "validity": "一个月",
+      "features": null
+    }
+  ]
+}

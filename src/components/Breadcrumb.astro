@@ -1,0 +1,37 @@
+---
+import { buildBreadcrumbSchema, type BreadcrumbItem } from '@/utils/seo';
+
+export interface Props {
+  items: BreadcrumbItem[];
+  emitSchema?: boolean;
+}
+
+const { items, emitSchema = true } = Astro.props;
+const schema = emitSchema ? buildBreadcrumbSchema(items) : null;
+---
+
+{schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+
+<nav aria-label="面包屑导航" class="text-xs sm:text-sm text-[var(--text-muted)] mb-6">
+  <ol class="flex flex-wrap items-center gap-1.5">
+    {
+      items.map((item, idx) => {
+        const isLast = idx === items.length - 1;
+        return (
+          <li class="inline-flex items-center gap-1.5">
+            {idx > 0 && <span aria-hidden="true" class="opacity-50">/</span>}
+            {isLast ? (
+              <span class="text-[var(--text-primary)] font-medium" aria-current="page">
+                {item.name}
+              </span>
+            ) : (
+              <a href={item.url} class="hover:text-indigo-500 transition-colors">
+                {item.name}
+              </a>
+            )}
+          </li>
+        );
+      })
+    }
+  </ol>
+</nav>

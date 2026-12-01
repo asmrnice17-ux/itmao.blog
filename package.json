@@ -1,0 +1,30 @@
+{
+  "name": "itmao-blog",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "IT猫 (itmao.blog) — 新一代 SEO/GEO 驱动型科技内容与机场评测平台",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "aff:import": "node scripts/affiliate/import-airports.mjs",
+    "validate:all": "node scripts/validation/validate-site.mjs",
+    "seo:indexnow": "node scripts/seo/submit-indexnow.mjs"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^4.2.5",
+    "@astrojs/rss": "^4.0.12",
+    "@tailwindcss/typography": "^0.5.16",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^5.7.0",
+    "tailwindcss": "^4.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.8.0"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4.40.0"
+  }
+}

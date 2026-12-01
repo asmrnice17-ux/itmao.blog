@@ -1,0 +1,321 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import TocSidebar from '@/components/TocSidebar.astro';
+import AffiliateBanner from '@/components/AffiliateBanner.astro';
+import FaqAccordion from '@/components/FaqAccordion.astro';
+import AirportCard from '@/components/AirportCard.astro';
+import { getAirportBySlug, getRelatedAirports, formatPrice } from '@/data/airports';
+import { AUTHORS } from '@/data/site';
+import { buildArticleSchema } from '@/utils/seo';
+
+export async function getStaticPaths() {
+  const reviews = await getCollection('airports');
+  return reviews.map((entry) => ({
+    params: { slug: entry.data.airportSlug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const airport = getAirportBySlug(entry.data.airportSlug);
+if (!airport) {
+  throw new Error(`Airport data missing for review slug: ${entry.data.airportSlug}`);
+}
+
+const { Content, headings } = await render(entry);
+const author = AUTHORS[entry.data.author];
+const relatedAirports = getRelatedAirports(airport.slug, 3);
+const compareLink = `/airport/compare/?slugs=${[airport.slug, ...relatedAirports.slice(0, 2).map((r) => r.slug)].join(',')}`;
+const goUrl = `${airport.shortLink}?src=review-${airport.slug}`;
+
+const articleSchema = buildArticleSchema({
+  type: 'Article',
+  title: entry.data.title,
+  description: entry.data.description,
+  url: airport.reviewUrl,
+  publishedAt: entry.data.publishedAt,
+  updatedAt: entry.data.updatedAt,
+  authorName: author.name,
+  section: '机场评测',
+  keywords: [entry.data.primaryKeyword, ...entry.data.secondaryKeywords],
+});
+---
+
+<BaseLayout
+  title={entry.data.seoTitle || `${entry.data.title} | IT猫`}
+  description={entry.data.description}
+  canonicalPath={airport.reviewUrl}
+  ogType="article"
+  publishedAt={entry.data.publishedAt}
+  updatedAt={entry.data.updatedAt}
+  schemas={[articleSchema]}
+  showReadingProgress={true}
+>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <Breadcrumb
+      items={[
+        { name: '首页', url: '/' },
+        { name: '机场推荐', url: '/airport/' },
+        { name: '机场排行榜', url: '/airport/ranking/' },
+        { name: `${airport.name}评测`, url: airport.reviewUrl },
+      ]}
+    />
+
+    <!-- Review Header -->
+    <header class="rounded-3xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 sm:p-9 mb-8">
+      <div class="flex flex-wrap items-center gap-2 text-xs mb-4">
+        <span class="px-2.5 py-0.5 rounded-full font-semibold bg-indigo-500/12 text-indigo-600 dark:text-indigo-300 border border-indigo-500/20">
+          #{String(airport.rank).padStart(2, '0')} 机场深度测评
+        </span>
+        <span class="px-2.5 py-0.5 rounded-full bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
+          资料核查：{airport.verifiedAt}
+        </span>
+        <span class="px-2.5 py-0.5 rounded-full bg-[var(--bg-subtle)] text-[var(--text-muted)]">
+          预计阅读 {entry.data.readingMinutes} 分钟
+        </span>
+      </div>
+
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight mb-4">
+        {entry.data.title}
+      </h1>
+
+      <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed max-w-3xl mb-6">
+        {entry.data.summaryVerdict}
+      </p>
+
+      <!-- Structured Spec Snapshot -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3.5 mb-6">
+        <div class="rounded-2xl bg-[var(--bg-subtle)] p-4 border border-[var(--border-hairline)]">
+          <div class="text-xs text-[var(--text-muted)]">月付最低</div>
+          <div class="text-xl font-extrabold font-mono text-indigo-600 dark:text-indigo-400 mt-1">
+            {formatPrice(airport.pricing.minMonthlyCny)}
+            <span class="text-xs font-normal text-[var(--text-muted)]">/月</span>
+          </div>
+          <div class="text-[11px] text-[var(--text-muted)] mt-0.5">{airport.pricing.minMonthlyTrafficGb ? `${airport.pricing.minMonthlyTrafficGb}GB/月起` : '暂无可靠数据'}</div>
+        </div>
+        <div class="rounded-2xl bg-[var(--bg-subtle)] p-4 border border-[var(--border-hairline)]">
+          <div class="text-xs text-[var(--text-muted)]">年付最低</div>
+          <div class="text-xl font-extrabold font-mono text-[var(--text-primary)] mt-1">
+            {formatPrice(airport.pricing.minAnnualCny)}
+            <span class="text-xs font-normal text-[var(--text-muted)]">/年</span>
+          </div>
+          <div class="text-[11px] text-[var(--text-muted)] mt-0.5">
+            {airport.pricing.minAnnualMonthlyEqCny ? `折 ¥${airport.pricing.minAnnualMonthlyEqCny}/月` : '暂无可靠数据'}
+          </div>
+        </div>
+        <div class="rounded-2xl bg-[var(--bg-subtle)] p-4 border border-[var(--border-hairline)]">
+          <div class="text-xs text-[var(--text-muted)]">不限时流量包</div>
+          <div class="text-lg font-bold font-mono text-[var(--text-primary)] mt-1">
+            {airport.pricing.hasOneTimePlan ? `${formatPrice(airport.pricing.minOneTimeCny)} 起` : '暂未收录'}
+          </div>
+          <div class="text-[11px] text-[var(--text-muted)] mt-0.5">
+            {airport.pricing.minOneTimeTrafficGb ? `${airport.pricing.minOneTimeTrafficGb}GB 起` : '按月/年周期为主'}
+          </div>
+        </div>
+        <div class="rounded-2xl bg-[var(--bg-subtle)] p-4 border border-[var(--border-hairline)]">
+          <div class="text-xs text-[var(--text-muted)]">官方优惠码</div>
+          <div class="text-lg font-bold font-mono text-emerald-600 dark:text-emerald-400 mt-1">
+            {airport.pricing.coupon || '见官网'}
+          </div>
+          <div class="text-[11px] text-[var(--text-muted)] mt-0.5">共 {airport.plans.length} 套公开方案</div>
+        </div>
+      </div>
+
+      <!-- Primary Conversion Actions -->
+      <div class="flex flex-wrap items-center gap-3">
+        <a
+          href={goUrl}
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 shadow-md shadow-indigo-500/20 transition-all"
+        >
+          前往 {airport.name} 官网入口
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a
+          href={compareLink}
+          class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold bg-[var(--bg-subtle)] border border-[var(--border-hairline)] hover:border-[var(--border-strong)] transition-colors"
+        >
+          与同类机场横向对比
+        </a>
+        <a href="/guides/" class="text-xs sm:text-sm font-medium text-[var(--text-secondary)] hover:text-indigo-500 px-2">
+          机场购买指南 →
+        </a>
+      </div>
+
+      <div class="mt-5 pt-4 border-t border-[var(--border-hairline)] flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-muted)]">
+        <span>作者：{author.name}（{author.role}）</span>
+        <span>发布：{entry.data.publishedAt} · 更新：{entry.data.updatedAt} · AFF 短链：<code class="px-1 py-0.5 rounded bg-[var(--bg-subtle)]">{airport.shortLink}</code></span>
+      </div>
+    </header>
+
+    <div class="mb-8">
+      <AffiliateBanner verifiedAt={airport.verifiedAt} />
+    </div>
+
+    <!-- Main 2-Column Body -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-8 min-w-0">
+        <!-- Quick Pros / Cons / Cautions Summary -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8" aria-label="优缺点速览">
+          <div class="rounded-2xl border border-emerald-500/25 bg-emerald-500/6 p-5">
+            <h2 class="text-sm font-bold text-emerald-700 dark:text-emerald-300 mb-3">核心优势（基于核验资料）</h2>
+            <ul class="space-y-2 text-xs sm:text-sm text-[var(--text-secondary)]">
+              {entry.data.pros.map((p) => <li class="flex gap-2"><span class="text-emerald-500 font-bold">+</span><span>{p}</span></li>)}
+            </ul>
+          </div>
+          <div class="rounded-2xl border border-rose-500/25 bg-rose-500/6 p-5">
+            <h2 class="text-sm font-bold text-rose-700 dark:text-rose-300 mb-3">不足与需留意点</h2>
+            <ul class="space-y-2 text-xs sm:text-sm text-[var(--text-secondary)]">
+              {entry.data.cons.map((c) => <li class="flex gap-2"><span class="text-rose-500 font-bold">−</span><span>{c}</span></li>)}
+            </ul>
+          </div>
+        </section>
+
+        <!-- Dynamic Verified Plan Matrix (driven directly by src/data/airports/<slug>.json!) -->
+        <section class="mb-10" aria-labelledby="plans-table-heading">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <h2 id="plans-table-heading" class="text-xl font-bold tracking-tight">
+              {airport.name} 完整公开套餐明细表（核查日期：{airport.verifiedAt}）
+            </h2>
+          </div>
+          <div class="overflow-x-auto rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm min-w-[640px]">
+              <thead>
+                <tr class="bg-[var(--bg-subtle)] border-b border-[var(--border-hairline)] text-[var(--text-muted)]">
+                  <th class="py-3 px-4">套餐名称</th>
+                  <th class="py-3 px-4">价格</th>
+                  <th class="py-3 px-4">流量配额</th>
+                  <th class="py-3 px-4">重置规则</th>
+                  <th class="py-3 px-4">有效期</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[var(--border-hairline)]">
+                {
+                  airport.plans.map((pl) => (
+                    <tr class="hover:bg-[var(--bg-subtle)]/60">
+                      <td class="py-3 px-4 font-semibold text-[var(--text-primary)]">
+                        {pl.name}
+                        {pl.features && <div class="text-[11px] font-normal text-[var(--text-muted)] mt-1 leading-relaxed">{pl.features}</div>}
+                      </td>
+                      <td class="py-3 px-4 font-mono font-semibold text-indigo-600 dark:text-indigo-400 whitespace-nowrap">{pl.priceText}</td>
+                      <td class="py-3 px-4 font-mono whitespace-nowrap">{pl.trafficText}</td>
+                      <td class="py-3 px-4 text-xs text-[var(--text-secondary)]">{pl.reset}</td>
+                      <td class="py-3 px-4 text-xs text-[var(--text-secondary)] whitespace-nowrap">{pl.validity}</td>
+                    </tr>
+                  ))
+                }
+              </tbody>
+            </table>
+          </div>
+          <p class="text-xs text-[var(--text-muted)] mt-2.5">
+            说明：套餐表格由统一机场数据库自动渲染，价格与规则如有变动请以 <a href={goUrl} target="_blank" rel="sponsored noopener noreferrer" class="underline text-indigo-500">{airport.name} 官网</a> 最新展示为准。
+          </p>
+        </section>
+
+        <!-- Deep Editorial MDX Body -->
+        <article class="prose prose-slate dark:prose-invert max-w-none itmao-prose">
+          <Content />
+        </article>
+
+        <!-- Cautions Box -->
+        {
+          entry.data.cautions.length > 0 && (
+            <section class="mt-10 rounded-2xl border border-amber-500/25 bg-amber-500/8 p-5 sm:p-6">
+              <h2 class="text-base font-bold text-[var(--text-primary)] mb-3">购买前核对清单（避免踩坑）</h2>
+              <ul class="space-y-2 text-sm text-[var(--text-secondary)]">
+                {entry.data.cautions.map((item) => (
+                  <li class="flex gap-2">
+                    <span class="text-amber-600 dark:text-amber-400 font-bold">•</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
+
+        <!-- FAQs -->
+        <FaqAccordion faqs={entry.data.faqs} title={`${airport.name} 常见问题（FAQ）`} />
+
+        <!-- Bottom CTA -->
+        <div class="mt-10 rounded-3xl border border-indigo-500/25 bg-gradient-to-br from-indigo-500/10 via-violet-500/8 to-transparent p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <h2 class="text-lg font-bold">确认 {airport.name} 最新套餐与可用性</h2>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)]">
+              {airport.pricing.couponNote} · 站内跳转短链：{airport.shortLink}（含推广链接）
+            </p>
+          </div>
+          <a
+            href={goUrl}
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+            class="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 transition-colors"
+          >
+            前往 {airport.name} 官网 ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Sticky Sidebar: TOC + Verified Technical Specs -->
+      <div class="lg:col-span-4 space-y-6">
+        <TocSidebar headings={headings} />
+
+        <div class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5 space-y-4">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">核验参数档案</div>
+          <dl class="space-y-3 text-xs">
+            <div class="flex justify-between gap-3 border-b border-[var(--border-hairline)] pb-2">
+              <dt class="text-[var(--text-muted)] shrink-0">线路类型</dt>
+              <dd class="text-right font-medium">{airport.specs.lines.join(' / ')}</dd>
+            </div>
+            <div class="flex justify-between gap-3 border-b border-[var(--border-hairline)] pb-2">
+              <dt class="text-[var(--text-muted)] shrink-0">节点地区</dt>
+              <dd class="text-right font-medium">{airport.specs.regions.join('、')}</dd>
+            </div>
+            <div class="flex justify-between gap-3 border-b border-[var(--border-hairline)] pb-2">
+              <dt class="text-[var(--text-muted)] shrink-0">协议支持</dt>
+              <dd class="text-right font-medium">{airport.specs.protocols.join('、')}</dd>
+            </div>
+            <div class="flex justify-between gap-3 border-b border-[var(--border-hairline)] pb-2">
+              <dt class="text-[var(--text-muted)] shrink-0">客户端标注</dt>
+              <dd class="text-right font-medium">{airport.specs.clients.join('、')}</dd>
+            </div>
+            <div class="flex justify-between gap-3 border-b border-[var(--border-hairline)] pb-2">
+              <dt class="text-[var(--text-muted)] shrink-0">设备限制</dt>
+              <dd class="text-right font-medium">{airport.specs.deviceLimit}</dd>
+            </div>
+            <div class="flex justify-between gap-3 border-b border-[var(--border-hairline)] pb-2">
+              <dt class="text-[var(--text-muted)] shrink-0">倍率说明</dt>
+              <dd class="text-right font-medium">{airport.specs.multiplier}</dd>
+            </div>
+            <div class="flex justify-between gap-3 border-b border-[var(--border-hairline)] pb-2">
+              <dt class="text-[var(--text-muted)] shrink-0">成立年份</dt>
+              <dd class="text-right text-[var(--text-muted)]">{airport.specs.foundedYear}</dd>
+            </div>
+            <div class="flex justify-between gap-3">
+              <dt class="text-[var(--text-muted)] shrink-0">实测状态</dt>
+              <dd class="text-right text-amber-600 dark:text-amber-400 font-medium">未进行虚构跑分（公开资料核验）</dd>
+            </div>
+          </dl>
+          <div class="pt-2 flex flex-col gap-2">
+            <a href="/airport/ranking/" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">← 返回 20 家机场排行榜</a>
+            <a href="/airport/compare/" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">打开机场横向对比工具 →</a>
+            <a href="/guides/" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">查看机场选购与协议指南 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Airports -->
+    <section class="mt-16 pt-12 border-t border-[var(--border-hairline)]" aria-labelledby="related-airports-heading">
+      <h2 id="related-airports-heading" class="text-2xl font-extrabold tracking-tight mb-6">更多相关机场测评</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {relatedAirports.map((item) => <AirportCard airport={item} srcTag={`related-${airport.slug}`} compact={true} />)}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

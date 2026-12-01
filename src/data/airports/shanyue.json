@@ -1,0 +1,134 @@
+{
+  "slug": "shanyue",
+  "rank": 10,
+  "name": "闪跃",
+  "platformKey": "闪跃",
+  "docName": "闪跃",
+  "docNo": 8,
+  "tier": "精简五档月付与年付组合",
+  "tagline": "精简 5 套核心套餐，覆盖 60GB 年付至 1TB 月付，结构干净易于决策",
+  "shortLink": "/go/shanyue/",
+  "reviewUrl": "/airport/reviews/shanyue/",
+  "aff": {
+    "id": "闪跃-03",
+    "codeNumber": "03",
+    "inviteCode": "FUeY6O6O",
+    "url": "https://rabbit.flashleapaff.com/#/?code=FUeY6O6O",
+    "host": "rabbit.flashleapaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥24/月起，150GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 24,
+    "minMonthlyTrafficGb": 150,
+    "minAnnualCny": 96,
+    "minAnnualMonthlyEqCny": 8,
+    "minAnnualTrafficGb": 60,
+    "hasOneTimePlan": false,
+    "minOneTimeCny": null,
+    "minOneTimeTrafficGb": null,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "偏好精简套餐、快速决策的用户",
+    "150GB–1TB 常规月付流量需求",
+    "追求每月重置周期透明的用户"
+  ],
+  "highlights": [
+    "年付版 ¥96/年（折合 ¥8/月，60GB/月）",
+    "月付 ¥24/月 150GB 起步，单 GB 价格随档位递减",
+    "最高档跃迁版 ¥134/月 1TB 流量"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "闪跃年付版",
+      "priceText": "¥96 / 年付（折合 ¥8/月）",
+      "priceCny": 96,
+      "cycle": "annual",
+      "trafficText": "60GB/月",
+      "trafficGb": 60,
+      "reset": "每月重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "闪动 Flicker",
+      "priceText": "¥24 / 月付",
+      "priceCny": 24,
+      "cycle": "monthly",
+      "trafficText": "150GB/月",
+      "trafficGb": 150,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "飞跃 Leap",
+      "priceText": "¥44 / 月付",
+      "priceCny": 44,
+      "cycle": "monthly",
+      "trafficText": "300GB/月",
+      "trafficGb": 300,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "瞬移 Teleport",
+      "priceText": "¥84 / 月付",
+      "priceCny": 84,
+      "cycle": "monthly",
+      "trafficText": "600GB/月",
+      "trafficGb": 600,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "跃迁 Warp",
+      "priceText": "¥134 / 月付",
+      "priceCny": 134,
+      "cycle": "monthly",
+      "trafficText": "1.0TB/月",
+      "trafficGb": 1024,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    }
+  ]
+}

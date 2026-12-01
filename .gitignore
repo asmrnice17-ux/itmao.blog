@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.astro/
+
+# Local private AFF management folder (NEVER commit to public repo)
+AFF链接/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# QA artifacts & temporary outputs
+qa-screenshots/
+.wrangler/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,134 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import ArticleCard from '@/components/ArticleCard.astro';
+import { CATEGORIES, type CategoryMeta } from '@/data/site';
+import { buildItemListSchema } from '@/utils/seo';
+
+export interface Props {
+  categoryKey: CategoryMeta['slug'];
+  subtopics: string[];
+  extraLinks?: { label: string; href: string }[];
+}
+
+const { categoryKey, subtopics, extraLinks = [] } = Astro.props;
+const cat = CATEGORIES[categoryKey];
+
+const allArticles = (await getCollection('articles'))
+  .filter((a) => a.data.status === 'published')
+  .sort((a, b) => b.data.updatedAt.localeCompare(a.data.updatedAt));
+
+const matched = allArticles.filter((a) => a.data.category === categoryKey);
+const supplementary = allArticles.filter((a) => a.data.category !== categoryKey).slice(0, 3);
+
+const listSchema = buildItemListSchema(
+  `${cat.name}专题文章`,
+  matched.map((a) => ({
+    name: a.data.title,
+    url: `/technology/${a.id}/`,
+    description: a.data.description,
+  }))
+);
+---
+
+<BaseLayout
+  title={cat.seoTitle}
+  description={cat.seoDescription}
+  canonicalPath={cat.hubUrl}
+  schemas={[listSchema]}
+>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <Breadcrumb
+      items={[
+        { name: '首页', url: '/' },
+        { name: '科技资讯', url: '/technology/' },
+        { name: cat.name, url: cat.hubUrl },
+      ]}
+    />
+
+    <header class="rounded-3xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-7 sm:p-10 mb-10 relative overflow-hidden">
+      <div class={`h-1.5 w-full absolute top-0 left-0 bg-gradient-to-r ${cat.accent}`} aria-hidden="true"></div>
+      <div class="max-w-3xl space-y-4">
+        <span class={`inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold border ${cat.badgeClass}`}>
+          IT猫专题集群 · {cat.shortName}
+        </span>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">{cat.name}</h1>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">{cat.description}</p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          {subtopics.map((s) => (
+            <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[var(--bg-subtle)] text-[var(--text-secondary)] border border-[var(--border-hairline)]">
+              {s}
+            </span>
+          ))}
+        </div>
+        {extraLinks.length > 0 && (
+          <div class="flex flex-wrap gap-3 pt-2">
+            {extraLinks.map((lnk) => (
+              <a
+                href={lnk.href}
+                class="inline-flex items-center px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 transition-colors"
+              >
+                {lnk.label}
+              </a>
+            ))}
+          </div>
+        )}
+      </div>
+    </header>
+
+    <section aria-labelledby="hub-articles-heading">
+      <div class="flex items-end justify-between mb-6">
+        <h2 id="hub-articles-heading" class="text-2xl font-extrabold tracking-tight">
+          {cat.name}深度内容（{matched.length} 篇）
+        </h2>
+        <a href="/technology/" class="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+          查看全部科技文章 →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {
+          matched.map((article) => (
+            <ArticleCard
+              title={article.data.title}
+              description={article.data.description}
+              href={`/technology/${article.id}/`}
+              category={article.data.category}
+              updatedAt={article.data.updatedAt}
+              readingMinutes={article.data.readingMinutes}
+              tags={article.data.tags}
+              cover={article.data.cover}
+              coverAlt={article.data.coverAlt}
+            />
+          ))
+        }
+      </div>
+    </section>
+
+    <slot />
+
+    {supplementary.length > 0 && (
+      <section class="mt-16 pt-12 border-t border-[var(--border-hairline)]">
+        <h2 class="text-xl font-bold tracking-tight mb-6">延伸阅读：其他科技专题精选</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {
+            supplementary.map((article) => (
+              <ArticleCard
+                title={article.data.title}
+                description={article.data.description}
+                href={`/technology/${article.id}/`}
+                category={article.data.category}
+                updatedAt={article.data.updatedAt}
+                readingMinutes={article.data.readingMinutes}
+                tags={article.data.tags}
+                cover={article.data.cover}
+                coverAlt={article.data.coverAlt}
+              />
+            ))
+          }
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

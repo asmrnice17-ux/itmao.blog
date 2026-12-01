@@ -1,0 +1,159 @@
+{
+  "slug": "wuyou",
+  "rank": 8,
+  "name": "无忧链接",
+  "platformKey": "无忧",
+  "docName": "无忧链接",
+  "docNo": 7,
+  "tier": "亲民月付入门与双档不限时",
+  "tagline": "年付低至 ¥79/年、月付 ¥19/月起，配套 100GB 与 300GB 永久不限时方案",
+  "shortLink": "/go/wuyou/",
+  "reviewUrl": "/airport/reviews/wuyou/",
+  "aff": {
+    "id": "无忧-03",
+    "codeNumber": "03",
+    "inviteCode": "PrxRJ5bb",
+    "url": "https://rabbit.worryfreeaff.com/#/?code=PrxRJ5bb",
+    "host": "rabbit.worryfreeaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥19/月起，100GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 19,
+    "minMonthlyTrafficGb": 100,
+    "minAnnualCny": 79,
+    "minAnnualMonthlyEqCny": 6.58,
+    "minAnnualTrafficGb": 40,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 108,
+    "minOneTimeTrafficGb": 100,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "追求 ¥20 以内月付起步的务实用户",
+    "年付轻量日常查阅资料人群",
+    "需要 100GB/300GB 永久备用包的用户"
+  ],
+  "highlights": [
+    "MINI 链接年付 ¥79/年（折合 ¥6.58/月）",
+    "舒心链接 ¥19/月 100GB，按购买日自动重置",
+    "提供 100GB（¥108）与 300GB（¥298）永久不限时包"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "MINI链接",
+      "priceText": "¥79 / 年付（折合 ¥6.58/月）",
+      "priceCny": 79,
+      "cycle": "annual",
+      "trafficText": "40GB/月",
+      "trafficGb": 40,
+      "reset": "每月按购买日自动重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "舒心链接",
+      "priceText": "¥19 / 月付",
+      "priceCny": 19,
+      "cycle": "monthly",
+      "trafficText": "100GB/月",
+      "trafficGb": 100,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "省心链接",
+      "priceText": "¥33 / 月付",
+      "priceCny": 33,
+      "cycle": "monthly",
+      "trafficText": "200GB/月",
+      "trafficGb": 200,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "随心链接",
+      "priceText": "¥77 / 月付",
+      "priceCny": 77,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "忘忧链接",
+      "priceText": "¥117 / 月付",
+      "priceCny": 117,
+      "cycle": "monthly",
+      "trafficText": "1.0TB/月",
+      "trafficGb": 1024,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "100G永久不限时 无忧链接",
+      "priceText": "¥108 / one-time",
+      "priceCny": 108,
+      "cycle": "one-time",
+      "trafficText": "100GB",
+      "trafficGb": 100,
+      "reset": "不自动重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    },
+    {
+      "index": 7,
+      "name": "300G永久不限时 无忧链接",
+      "priceText": "¥298 / one-time",
+      "priceCny": 298,
+      "cycle": "one-time",
+      "trafficText": "300GB",
+      "trafficGb": 300,
+      "reset": "不自动重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    }
+  ]
+}

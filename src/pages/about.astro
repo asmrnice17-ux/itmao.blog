@@ -1,0 +1,63 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import { AUTHORS, SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="关于 IT猫（itmao.blog）：编辑原则、内容研究方法与资料来源政策 | IT猫"
+  description="了解 IT猫 的品牌定位、编辑团队分工、多源交叉核查研究流程、资料更新政策与零虚构评测承诺。"
+  canonicalPath="/about/"
+>
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10">
+    <Breadcrumb items={[{ name: '首页', url: '/' }, { name: '关于我们', url: '/about/' }]} />
+
+    <header class="space-y-4">
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">关于 IT猫（itmao.blog）</h1>
+      <p class="text-base text-[var(--text-secondary)] leading-relaxed">
+        <strong>IT猫（itmao.blog）</strong> 是一个坚持证据导向与结构化透明的中文科技内容与代理服务核验平台。我们的口号是「探索科技，理解未来」（Explore Technology. Understand the Future.），覆盖 AI、NVIDIA 算力、Apple 生态、游戏图形及 20 家机场公开套餐的系统化梳理。
+      </p>
+    </header>
+
+    <section class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 sm:p-8 space-y-4">
+      <h2 class="text-xl font-bold">一、编辑原则（Editorial Standards）</h2>
+      <ul class="space-y-2.5 text-sm text-[var(--text-secondary)] list-disc pl-5 leading-relaxed">
+        <li><strong>事实与观点严格分离</strong>：对于尚未发布的产品（如 iPhone 18 标准版、GTA 6 PC 版等），文章必须明确区分官方公告、供应链共识与媒体推测，绝不将传闻写成官方规格。</li>
+        <li><strong>零虚构评测与零虚假评分</strong>：未进行实地测试的机场，绝不编造「实测 500Mbps」「晚高峰 4K 秒开」等虚假结论，也不制造虚构的用户评价与百分制打分。</li>
+        <li><strong>缺失字段如实披露</strong>：凡官方公开资料未写明的成立年份、团队所在地、协议或重置口径，统一标注「暂无可靠数据」或「以官网为准」。</li>
+        <li><strong>商业独立与透明披露</strong>：站点通过联盟推广维持运营，所有推广入口统一标注并附带完整<a href="/affiliate-disclosure/" class="underline text-indigo-500">联盟推广披露</a>，不以佣金比例篡改事实数据。</li>
+      </ul>
+    </section>
+
+    <section class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 sm:p-8 space-y-4">
+      <h2 class="text-xl font-bold">二、内容研究方法与资料来源政策</h2>
+      <ol class="space-y-2.5 text-sm text-[var(--text-secondary)] list-decimal pl-5 leading-relaxed">
+        <li><strong>一手官方信源优先</strong>：科技深度文章优先查证 NVIDIA Newsroom、Apple Newsroom、Rockstar Newswire、SpaceX、Anthropic、OpenAI 及开源项目官方仓库文档。</li>
+        <li><strong>多源交叉验证</strong>：每篇深度文章至少核对 3 个独立可靠信源，关键数字、时间点与架构名称均在文末完整列出参考资料。</li>
+        <li><strong>结构化机场数据库</strong>：20 家机场套餐数据独立存储于结构化 JSON 数据库中，与文章正文解耦，便于后续统一核验与批量更新。</li>
+      </ol>
+    </section>
+
+    <section class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 sm:p-8 space-y-4">
+      <h2 class="text-xl font-bold">三、内容更新与纠错政策</h2>
+      <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+        每篇文章和机场测评页均明确标注<strong>发布日期</strong>、<strong>最后更新日期</strong>与<strong>资料核查日期</strong>（当前全站基准核查日期：{SITE.verifiedDate}）。当厂商发布新硬件、调整定价或机场变更套餐规则时，编辑部将复核对应条目并同步更新页面标注与 sitemap。若您发现任何信息过时或疏漏，欢迎通过<a href="/contact/" class="underline text-indigo-500">联系我们</a>反馈。
+      </p>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-xl font-bold">四、编辑研究团队分工</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {
+          Object.values(AUTHORS).map((a) => (
+            <div class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5 space-y-2">
+              <div class="font-bold text-base">{a.name}</div>
+              <div class="text-xs text-indigo-600 dark:text-indigo-400 font-medium">{a.role}</div>
+              <p class="text-xs text-[var(--text-secondary)] leading-relaxed">{a.bio}</p>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+  </div>
+</BaseLayout>

@@ -1,0 +1,26 @@
+---
+import TopicHubTemplate from '@/components/TopicHubTemplate.astro';
+import AirportCard from '@/components/AirportCard.astro';
+import { getFeaturedAirports } from '@/data/airports';
+
+const topAirports = getFeaturedAirports(3);
+---
+
+<TopicHubTemplate
+  categoryKey="guides"
+  subtopics={['机场购买避坑清单', 'IPLC / IEPL / BGP 区别', 'Shadowsocks vs VLESS Reality', 'Hysteria2 & AnyTLS', 'sing-box 与 Mihomo']}
+  extraLinks={[
+    { label: '查看 20 家机场榜单', href: '/airport/ranking/' },
+    { label: '打开机场横向对比', href: '/airport/compare/' },
+  ]}
+>
+  <section class="mt-14 pt-10 border-t border-[var(--border-hairline)]">
+    <div class="flex items-end justify-between mb-6">
+      <h2 class="text-xl font-bold tracking-tight">实战结合：精选机场快速入口</h2>
+      <a href="/airport/" class="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">查看全部 20 家 →</a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {topAirports.map((a) => <AirportCard airport={a} srcTag="guides-hub" compact={true} />)}
+    </div>
+  </section>
+</TopicHubTemplate>

@@ -1,0 +1,147 @@
+{
+  "slug": "jilianyun",
+  "rank": 15,
+  "name": "极连云",
+  "platformKey": "极连云",
+  "docName": "极连云",
+  "docNo": 13,
+  "tier": "低门槛 ¥18/月起步与 600GB 永久包",
+  "tagline": "¥18/月 100GB 起步，同时提供 ¥399 / 600GB 大容量不限时方案",
+  "shortLink": "/go/jilianyun/",
+  "reviewUrl": "/airport/reviews/jilianyun/",
+  "aff": {
+    "id": "极连云-03",
+    "codeNumber": "03",
+    "inviteCode": "KuuEhjTB",
+    "url": "https://jichangbaike01.jlcvipaff.cc/#/?code=KuuEhjTB",
+    "host": "jichangbaike01.jlcvipaff.cc"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥18/月起，100GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 18,
+    "minMonthlyTrafficGb": 100,
+    "minAnnualCny": 96,
+    "minAnnualMonthlyEqCny": 8,
+    "minAnnualTrafficGb": 60,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 399,
+    "minOneTimeTrafficGb": 600,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "追求 ¥20 以下月付门槛的用户",
+    "500GB–1TB 高性价比月付人群",
+    "看重 600GB 中大额永久包的用户"
+  ],
+  "highlights": [
+    "基础套餐 ¥18/月 100GB，旗舰版 ¥61/月 500GB",
+    "提供 ¥399 / 600GB 不限时套餐",
+    "年付体验包 ¥96/年（60GB/月）"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "限时年付套餐体验",
+      "priceText": "¥96 / 年付（折合 ¥8/月）",
+      "priceCny": 96,
+      "cycle": "annual",
+      "trafficText": "60GB/月",
+      "trafficGb": 60,
+      "reset": "季付以上购买日起算每 30 天自动更新流量（官方宣称）",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "极连云·基础套餐",
+      "priceText": "¥18 / 月付",
+      "priceCny": 18,
+      "cycle": "monthly",
+      "trafficText": "100GB/月",
+      "trafficGb": 100,
+      "reset": "月付套餐的具体重置口径尚未确认；卡片仅标示季付以上购买后每30天更新流量（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "极连云·进阶套餐",
+      "priceText": "¥32 / 月付",
+      "priceCny": 32,
+      "cycle": "monthly",
+      "trafficText": "200GB/月",
+      "trafficGb": 200,
+      "reset": "月付套餐的具体重置口径尚未确认；卡片仅标示季付以上购买后每30天更新流量（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "极连云·旗舰套餐",
+      "priceText": "¥61 / 月付",
+      "priceCny": 61,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "月付套餐的具体重置口径尚未确认；卡片仅标示季付以上购买后每30天更新流量（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "极连云·尊享套餐",
+      "priceText": "¥122 / 月付",
+      "priceCny": 122,
+      "cycle": "monthly",
+      "trafficText": "1.0TB/月",
+      "trafficGb": 1024,
+      "reset": "月付套餐的具体重置口径尚未确认；卡片仅标示季付以上购买后每30天更新流量（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "极连云·不限时套餐",
+      "priceText": "¥399 / one-time",
+      "priceCny": 399,
+      "cycle": "one-time",
+      "trafficText": "600GB",
+      "trafficGb": 600,
+      "reset": "不自动重置；官方宣称支持付费重置，但准确重置价格需向官方确认",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    }
+  ]
+}

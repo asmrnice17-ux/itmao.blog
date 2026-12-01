@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="itmao-g" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090D18"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#itmao-g)" stroke-width="2.5"/>
+  <!-- Geometric tech cat silhouette -->
+  <path d="M16 24L20 12L29 20H35L44 12L48 24V38C48 45.732 41.732 52 34 52H30C22.268 52 16 45.732 16 38V24Z" fill="url(#itmao-g)" fill-opacity="0.18" stroke="url(#itmao-g)" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Glowing eyes -->
+  <rect x="23" y="30" width="6" height="4" rx="2" fill="#E0E7FF"/>
+  <rect x="35" y="30" width="6" height="4" rx="2" fill="#38BDF8"/>
+  <!-- Terminal nose chevron -->
+  <path d="M29 40L32 43L35 40" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

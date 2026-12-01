@@ -1,0 +1,160 @@
+{
+  "slug": "dalaoyun",
+  "rank": 5,
+  "name": "大佬云",
+  "platformKey": "大佬云",
+  "docName": "大佬云",
+  "docNo": 20,
+  "tier": "IEPL/IPLC 专线全倍率与 7×24 客服",
+  "tagline": "官方标注全线路 IEPL/IPLC 专线、1× 倍率、多区域节点与 7×24 客服支持",
+  "shortLink": "/go/dalaoyun/",
+  "reviewUrl": "/airport/reviews/dalaoyun/",
+  "aff": {
+    "id": "大佬云-03",
+    "codeNumber": "03",
+    "inviteCode": "3zpDIQRe",
+    "url": "https://98764.dalaoyunaff.com/#/?code=3zpDIQRe",
+    "host": "98764.dalaoyunaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥19.99/月起，100GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 19.99,
+    "minMonthlyTrafficGb": 100,
+    "minAnnualCny": 96,
+    "minAnnualMonthlyEqCny": 8,
+    "minAnnualTrafficGb": 60,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 268,
+    "minOneTimeTrafficGb": 200,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "IPLC 专线",
+      "IEPL 专线"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "欧洲"
+    ],
+    "clients": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "unlocks": [
+      "Netflix",
+      "Disney+",
+      "ChatGPT",
+      "Claude"
+    ],
+    "deviceLimit": "官方标注不限设备数",
+    "speedLimit": "官方标注不限速（部分套餐标注单节点峰值最高 2.5Gbps）",
+    "multiplier": "官方标注全节点 1× 倍率",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "关注售后响应与全平台兼容的用户",
+    "AI 生产力工具与流媒体用户",
+    "中大流量多设备稳定主力人群"
+  ],
+  "highlights": [
+    "¥19.99/月起（100GB/月），年付活动包 ¥96/年",
+    "官方标注 IEPL/IPLC 专线、全节点 1× 倍率与 7×24 客服",
+    "明确标注港台日韩新美及欧美多区域节点"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "年付活动包",
+      "priceText": "¥96 / 年付（折合 ¥8/月）",
+      "priceCny": 96,
+      "cycle": "annual",
+      "trafficText": "60GB/月",
+      "trafficGb": 60,
+      "reset": "购买日起算，每 30 天自动重置",
+      "validity": "一年",
+      "features": "全 IPLC 专线，低延迟，单节点峰值最高 2.5Gbps；全节点 1× 倍率，晚高峰不限速；原生 IP，解锁 Netflix/Disney+；不限设备数"
+    },
+    {
+      "index": 2,
+      "name": "财云·福利版",
+      "priceText": "¥19.99 / 月付",
+      "priceCny": 19.99,
+      "cycle": "monthly",
+      "trafficText": "100GB/月",
+      "trafficGb": 100,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "全线路 IEPL 专线，99.9% 高可用 SLA；全节点 1× 倍率，晚高峰不限速；香港/台湾/日本/韩国/美国/新加坡节点；解锁 ChatGPT/Claude；支持 Windows/macOS/iOS/Android；7×24 客服；不限设备数"
+    },
+    {
+      "index": 3,
+      "name": "初云·进阶版",
+      "priceText": "¥25 / 月付",
+      "priceCny": 25,
+      "cycle": "monthly",
+      "trafficText": "150GB/月",
+      "trafficGb": 150,
+      "reset": "每 30 天重置流量",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "IEPL 专线；全节点 1× 倍率，晚高峰不限速；港台日新美节点；原生 IP，解锁 Netflix/Disney+/ChatGPT；7×24 客服；不限设备数"
+    },
+    {
+      "index": 4,
+      "name": "凌云·基础版",
+      "priceText": "¥43 / 月付",
+      "priceCny": 43,
+      "cycle": "monthly",
+      "trafficText": "300GB/月",
+      "trafficGb": 300,
+      "reset": "每 30 天重置流量",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "全 IPLC 专线，智能选路；全节点 1× 倍率，晚高峰不限速；亚洲/欧洲/美洲多地区节点；原生 IP，解锁 Netflix/Disney+/ChatGPT；不限设备数"
+    },
+    {
+      "index": 5,
+      "name": "御云·高级版",
+      "priceText": "¥73 / 月付",
+      "priceCny": 73,
+      "cycle": "monthly",
+      "trafficText": "600GB/月",
+      "trafficGb": 600,
+      "reset": "每 30 天重置流量",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "全 IPLC 专线，单节点峰值带宽可达 2.5Gbps；全节点 1× 倍率；亚洲/欧洲/美洲多区域节点；原生 IP，解锁 Netflix/Disney+/ChatGPT；7×24 客服；不限设备数"
+    },
+    {
+      "index": 6,
+      "name": "闲云·随心包",
+      "priceText": "¥268 / one-time",
+      "priceCny": 268,
+      "cycle": "one-time",
+      "trafficText": "200GB",
+      "trafficGb": 200,
+      "reset": "不按月清零",
+      "validity": "终身有效，用完为止",
+      "features": "适合偶尔使用、备用线路；不限设备数，不限速"
+    }
+  ]
+}

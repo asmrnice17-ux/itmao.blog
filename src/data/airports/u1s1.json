@@ -1,0 +1,146 @@
+{
+  "slug": "u1s1",
+  "rank": 6,
+  "name": "U1S1",
+  "platformKey": "U1S1",
+  "docName": "U1S1",
+  "docNo": 5,
+  "tier": "直白梯度与高额定制方案",
+  "tagline": "从 ¥96/年轻量包到 1.5TB 月付及定制套餐，定价结构直观且附带官方优惠码",
+  "shortLink": "/go/u1s1/",
+  "reviewUrl": "/airport/reviews/u1s1/",
+  "aff": {
+    "id": "U1S1-03",
+    "codeNumber": "03",
+    "inviteCode": "StxlHUER",
+    "url": "https://jichangbaike.vipaff.cc/#/?code=StxlHUER",
+    "host": "jichangbaike.vipaff.cc"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥20/月起，120GB/月",
+    "coupon": "U1S1",
+    "couponNote": "官方标注优惠码：U1S1（实际折扣与有效期以官网结账页为准）",
+    "minMonthlyCny": 20,
+    "minMonthlyTrafficGb": 120,
+    "minAnnualCny": 96,
+    "minAnnualMonthlyEqCny": 8,
+    "minAnnualTrafficGb": 60,
+    "hasOneTimePlan": false,
+    "minOneTimeCny": null,
+    "minOneTimeTrafficGb": null,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "喜欢简单直接套餐划分的用户",
+    "120GB–1.5TB 月付用户",
+    "有定制流量需求的企业或工作室"
+  ],
+  "highlights": [
+    "提供官方优惠码 U1S1",
+    "年付 ¥96/年（60GB/月），月付 ¥20/月起（120GB/月）",
+    "最高提供 1.5TB/月 及 ¥600/月 定制方案"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "就是好用包",
+      "priceText": "¥96 / 年付（折合 ¥8/月）",
+      "priceCny": 96,
+      "cycle": "annual",
+      "trafficText": "60GB/月",
+      "trafficGb": 60,
+      "reset": "每月重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "普通人真够了包",
+      "priceText": "¥20 / 月付",
+      "priceCny": 20,
+      "cycle": "monthly",
+      "trafficText": "120GB/月",
+      "trafficGb": 120,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "你以为用不到包",
+      "priceText": "¥40 / 月付",
+      "priceCny": 40,
+      "cycle": "monthly",
+      "trafficText": "300GB/月",
+      "trafficGb": 300,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "瘾大就拉满包",
+      "priceText": "¥100 / 月付",
+      "priceCny": 100,
+      "cycle": "monthly",
+      "trafficText": "700GB/月",
+      "trafficGb": 700,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "我全都要包",
+      "priceText": "¥180 / 月付",
+      "priceCny": 180,
+      "cycle": "monthly",
+      "trafficText": "1.5TB/月",
+      "trafficGb": 1536,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "定制包",
+      "priceText": "¥600 / 月付",
+      "priceCny": 600,
+      "cycle": "monthly",
+      "trafficText": "按需求定制",
+      "trafficGb": null,
+      "reset": "按定制方案",
+      "validity": "按定制方案",
+      "features": null
+    }
+  ]
+}

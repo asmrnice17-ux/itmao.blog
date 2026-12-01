@@ -1,0 +1,131 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import AirportCard from '@/components/AirportCard.astro';
+import AffiliateBanner from '@/components/AffiliateBanner.astro';
+import FaqAccordion from '@/components/FaqAccordion.astro';
+import { getAllAirports } from '@/data/airports';
+import { SITE } from '@/data/site';
+import { buildItemListSchema } from '@/utils/seo';
+
+const airports = getAllAirports();
+const withOneTime = airports.filter((a) => a.pricing.hasOneTimePlan);
+const budgetMonthly = airports.filter((a) => a.pricing.minMonthlyCny !== null && a.pricing.minMonthlyCny <= 20);
+const dedicatedLines = airports.filter((a) => a.specs.lines.some((l) => /IPLC|IEPL/i.test(l)));
+
+const faqs = [
+  {
+    question: 'IT猫是如何整理这 20 家机场资料的？',
+    answer: '本站所有机场套餐价格、流量额度、重置周期与线路标注均来源于本地核验资料库，并统一标注核查日期（2026-12-01）。对于官方未明确公开的运营年份、节点数或协议细节，本站统一标注为「暂无可靠数据」，不进行任何虚构填补。',
+  },
+  {
+    question: '新手第一次购买机场，应该选月付、年付还是不限时流量包？',
+    answer: '建议优先从月付入门档开始验证自身网络环境（电信/联通/移动）与常用客户端的兼容性；确认长期稳定且日常用量偏轻（45–80GB/月）时，再考虑折合月均 ¥6.5–¥10 的年付轻量包；如果仅作偶尔查阅资料或备用线路，可选择不限时流量包避免按月清零浪费。',
+  },
+  {
+    question: '为什么 IT猫不给机场打「9.8 分」或「晚高峰 500Mbps 实测」标签？',
+    answer: '跨境网络速度受本地运营商、时段、出口波动和客户端配置影响极大，单次跑分不具备普适性。IT猫严格禁止伪造评分和虚构测速结论，仅呈现可核验的定价结构、流量口径、官方标注特性及购买前避坑要点。',
+  },
+  {
+    question: '站内 /go/ 短链接是什么？点击会增加我的费用吗？',
+    answer: '/go/<机场标识>/ 是 IT猫统一维护的站内跳转短链接，指向对应机场经过域名白名单校验的官方推广入口，不会增加您的购买价格；部分机场还提供官方优惠码（已在详情页明确标注）。',
+  },
+];
+
+const listSchema = buildItemListSchema(
+  '2026 年 20 家机场推荐与测评总览',
+  airports.map((a) => ({ name: a.name, url: a.reviewUrl, description: a.tagline }))
+);
+---
+
+<BaseLayout
+  title="2026 机场推荐与代理服务评测中心：20 家套餐透明核验 | IT猫"
+  description="IT猫机场推荐中心汇总 20 家机场的公开套餐价格、月付/年付/不限时流量配额、专线标注与深度测评入口，支持在线横向对比，零虚假评分。"
+  canonicalPath="/airport/"
+  schemas={[listSchema]}
+>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <Breadcrumb items={[{ name: '首页', url: '/' }, { name: '机场推荐', url: '/airport/' }]} />
+
+    <!-- Hero Banner -->
+    <div class="rounded-3xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-7 sm:p-10 mb-8 relative overflow-hidden">
+      <div class="absolute right-0 top-0 w-72 h-72 bg-indigo-500/10 blur-3xl rounded-full pointer-events-none" aria-hidden="true"></div>
+      <div class="relative max-w-3xl space-y-4">
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/12 text-indigo-600 dark:text-indigo-300 border border-indigo-500/20">
+          2026 机场评测集群 · 共收录 {airports.length} 家
+        </span>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">2026 机场推荐与代理服务核验中心</h1>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+          拒绝模板化软文与虚构测速。IT猫按统一数据结构拆解 20 家机场的全部公开套餐、单 GB 成本、流量重置规则、专线标注与适用场景，帮你按预算与真实用量做理性决策。
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="/airport/ranking/" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 transition-colors">
+            查看 20 家机场排行榜
+          </a>
+          <a href="/airport/compare/" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--bg-subtle)] border border-[var(--border-hairline)] hover:border-[var(--border-strong)] transition-colors">
+            打开机场横向对比
+          </a>
+          <a href="/guides/" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--bg-subtle)] border border-[var(--border-hairline)] hover:border-[var(--border-strong)] transition-colors">
+            阅读机场选购指南
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mb-8">
+      <AffiliateBanner verifiedAt={SITE.verifiedDate} />
+    </div>
+
+    <!-- Quick Scenario Navigation -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12" aria-label="按场景筛选">
+      <div class="itmao-card p-5 space-y-2">
+        <div class="text-xs font-mono text-indigo-600 dark:text-indigo-400">BUDGET MONTHLY (≤ ¥20)</div>
+        <h2 class="text-lg font-bold">¥20 以内高性价比月付（{budgetMonthly.length} 家）</h2>
+        <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
+          月付门槛低至 ¥14.9–¥20，适合首次体验或预算敏感用户，包括：
+          {budgetMonthly.slice(0, 6).map((a) => a.name).join('、')}等。
+        </p>
+        <a href="/airport/ranking/?filter=budget" class="inline-block text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline pt-1">
+          在榜单中筛选 →
+        </a>
+      </div>
+
+      <div class="itmao-card p-5 space-y-2">
+        <div class="text-xs font-mono text-emerald-600 dark:text-emerald-400">IPLC / IEPL LABELED</div>
+        <h2 class="text-lg font-bold">明确标注 IPLC/IEPL 专线（{dedicatedLines.length} 家）</h2>
+        <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
+          官方套餐明细中明确标注 IPLC 或 IEPL 专线的服务商，包括：
+          {dedicatedLines.map((a) => a.name).join('、')}。
+        </p>
+        <a href="/airport/ranking/?filter=line" class="inline-block text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline pt-1">
+          在榜单中筛选 →
+        </a>
+      </div>
+
+      <div class="itmao-card p-5 space-y-2">
+        <div class="text-xs font-mono text-cyan-600 dark:text-cyan-400">ONE-TIME TRAFFIC</div>
+        <h2 class="text-lg font-bold">提供永久不限时流量包（{withOneTime.length} 家）</h2>
+        <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
+          支持一次性付费、流量不按月清零的备用方案，适合低频使用与多线路冗余备份。
+        </p>
+        <a href="/airport/ranking/?filter=onetime" class="inline-block text-xs font-semibold text-cyan-600 dark:text-cyan-400 hover:underline pt-1">
+          在榜单中筛选 →
+        </a>
+      </div>
+    </section>
+
+    <!-- All 20 Airports Grid -->
+    <section aria-labelledby="all-airports-heading">
+      <div class="flex items-end justify-between gap-4 mb-6">
+        <h2 id="all-airports-heading" class="text-2xl font-extrabold tracking-tight">全部 20 家机场深度测评入口</h2>
+        <span class="text-xs text-[var(--text-muted)]">点击「查看深度测评」阅读 17 项维度完整拆解</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {airports.map((airport) => <AirportCard airport={airport} srcTag="airport-hub" />)}
+      </div>
+    </section>
+
+    <FaqAccordion faqs={faqs} title="机场选购与核验常见问题" />
+  </div>
+</BaseLayout>

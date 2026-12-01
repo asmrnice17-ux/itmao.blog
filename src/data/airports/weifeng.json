@@ -1,0 +1,147 @@
+{
+  "slug": "weifeng",
+  "rank": 2,
+  "name": "微风网络",
+  "platformKey": "微风",
+  "docName": "微风网络",
+  "docNo": 2,
+  "tier": "全 IPLC 专线与不限时双轨",
+  "tagline": "标注全 IPLC 专线且不限设备数与速率，覆盖年付、月付及大额不限时流量包",
+  "shortLink": "/go/weifeng/",
+  "reviewUrl": "/airport/reviews/weifeng/",
+  "aff": {
+    "id": "微风-03",
+    "codeNumber": "03",
+    "inviteCode": "hlxjYu1r",
+    "url": "https://rabbit.breezenetaff.com/#/?code=hlxjYu1r",
+    "host": "rabbit.breezenetaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥25/月起，200 GB / 月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 25,
+    "minMonthlyTrafficGb": 200,
+    "minAnnualCny": 99,
+    "minAnnualMonthlyEqCny": 8.25,
+    "minAnnualTrafficGb": 60,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 200,
+    "minOneTimeTrafficGb": 270,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "IPLC 专线"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "官方标注不限设备数",
+    "speedLimit": "官方标注不限速",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "看重专线低延迟体验的用户",
+    "多设备同时在线家庭/个人用户",
+    "需要大额不限时流量包的备用人群"
+  ],
+  "highlights": [
+    "清风年付 ¥99/年（折合 ¥8.25/月），官方标注全 IPLC 专线",
+    "不限设备数、不限速",
+    "提供 270GB/570GB 永久不限时包"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "清风",
+      "priceText": "¥99 / 年付（折合 ¥8.25/月）",
+      "priceCny": 99,
+      "cycle": "annual",
+      "trafficText": "60 GB / 月",
+      "trafficGb": 60,
+      "reset": "每月按购买日期自动重置",
+      "validity": "一年",
+      "features": "全 IPLC 专线，不限设备数，不限速"
+    },
+    {
+      "index": 2,
+      "name": "乘风",
+      "priceText": "¥25 / 月付",
+      "priceCny": 25,
+      "cycle": "monthly",
+      "trafficText": "200 GB / 月",
+      "trafficGb": 200,
+      "reset": "具体重置日期请向官方客服确认",
+      "validity": "暂无可靠数据",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "破风",
+      "priceText": "¥55 / 月付",
+      "priceCny": 55,
+      "cycle": "monthly",
+      "trafficText": "500 GB / 月",
+      "trafficGb": 500,
+      "reset": "具体重置日期请向官方客服确认",
+      "validity": "暂无可靠数据",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "御风",
+      "priceText": "¥125 / 月付",
+      "priceCny": 125,
+      "cycle": "monthly",
+      "trafficText": "1200 GB / 月",
+      "trafficGb": 1200,
+      "reset": "具体重置日期请向官方客服确认",
+      "validity": "暂无可靠数据",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "信风·不限时",
+      "priceText": "¥200 / one-time",
+      "priceCny": 200,
+      "cycle": "one-time",
+      "trafficText": "270 GB",
+      "trafficGb": 270,
+      "reset": "暂无可靠数据",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "长风·不限时",
+      "priceText": "¥370 / one-time",
+      "priceCny": 370,
+      "cycle": "one-time",
+      "trafficText": "570 GB",
+      "trafficGb": 570,
+      "reset": "暂无可靠数据",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    }
+  ]
+}

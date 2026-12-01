@@ -1,0 +1,39 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="联盟推广披露（Affiliate Disclosure）| IT猫"
+  description="IT猫（itmao.blog）关于站内 /go/ 联盟推广链接、佣金机制与客观核验独立性的完整透明披露。"
+  canonicalPath="/affiliate-disclosure/"
+>
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-8">
+    <Breadcrumb items={[{ name: '首页', url: '/' }, { name: '联盟推广披露', url: '/affiliate-disclosure/' }]} />
+
+    <header class="space-y-2">
+      <h1 class="text-3xl font-extrabold tracking-tight">联盟推广披露（Affiliate Disclosure）</h1>
+      <p class="text-xs text-[var(--text-muted)]">核验日期：{SITE.verifiedDate}</p>
+    </header>
+
+    <div class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 sm:p-8 space-y-5 text-sm text-[var(--text-secondary)] leading-relaxed">
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-[var(--text-primary)]">1. 为什么存在联盟推广链接？</h2>
+        <p>为维持 IT猫（itmao.blog）的服务器部署、深度科技内容研究与机场套餐数据库的长期维护，本站加入了部分代理服务商的联盟推广计划（Affiliate Program）。当您通过本站 <code class="px-1 py-0.5 rounded bg-[var(--bg-subtle)]">/go/&lt;机场标识&gt;/</code> 链接访问并购买服务时，本站可能会获得一定比例的推广佣金。</p>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-[var(--text-primary)]">2. 对读者成本的影响</h2>
+        <p>使用本站的联盟推广链接<strong>不会增加您的任何购买费用</strong>。相反，我们在数据库中明确整理了官方公开优惠码（如适用），帮助您以更透明的成本选择套餐。</p>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-[var(--text-primary)]">3. 客观性与编辑底线</h2>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>所有联盟出站链接均添加 <code class="px-1 py-0.5 rounded bg-[var(--bg-subtle)]">rel="sponsored noopener noreferrer"</code> 属性，明确告知用户与搜索引擎其商业推广属性。</li>
+          <li>所有跳转短链接均经过目标域名白名单校验，防止开放重定向风险。</li>
+          <li>我们绝不因佣金关系编造虚假测速数据、伪造评分或隐瞒重置规则不明、缺少不限时包等客观短板。</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

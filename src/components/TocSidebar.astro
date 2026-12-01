@@ -1,0 +1,84 @@
+---
+export interface TocHeading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+export interface Props {
+  headings: TocHeading[];
+}
+
+const { headings } = Astro.props;
+const filtered = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
+---
+
+{
+  filtered.length > 0 && (
+    <aside aria-label="文章目录" class="lg:sticky lg:top-24 space-y-3">
+      <!-- Mobile collapsible TOC -->
+      <details class="lg:hidden rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-4">
+        <summary class="text-sm font-semibold cursor-pointer select-none flex items-center justify-between">
+          <span>文章目录（{filtered.length} 节）</span>
+          <span class="text-xs text-[var(--text-muted)]">展开/收起</span>
+        </summary>
+        <ul class="mt-3 space-y-1.5 text-sm border-t border-[var(--border-hairline)] pt-3">
+          {filtered.map((h) => (
+            <li class={h.depth === 3 ? 'pl-4' : ''}>
+              <a href={`#${h.slug}`} class="block py-1 text-[var(--text-secondary)] hover:text-indigo-500 transition-colors">
+                {h.text}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
+
+      <!-- Desktop sticky TOC -->
+      <div class="hidden lg:block rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5">
+        <div class="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-3">文章目录</div>
+        <ul id="desktop-toc-list" class="space-y-1.5 text-sm max-h-[65vh] overflow-y-auto pr-1">
+          {filtered.map((h) => (
+            <li class={h.depth === 3 ? 'pl-3.5 text-xs' : ''}>
+              <a
+                href={`#${h.slug}`}
+                data-toc-link={h.slug}
+                class="block py-1 border-l-2 border-transparent pl-2.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-indigo-400 transition-colors"
+              >
+                {h.text}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <script is:inline>
+        (function () {
+          var links = Array.prototype.slice.call(document.querySelectorAll('[data-toc-link]'));
+          if (!links.length || !('IntersectionObserver' in window)) return;
+          var activeSlug = '';
+          var setActive = function (slug) {
+            if (!slug || slug === activeSlug) return;
+            activeSlug = slug;
+            links.forEach(function (a) {
+              var match = a.getAttribute('data-toc-link') === slug;
+              a.classList.toggle('border-indigo-500', match);
+              a.classList.toggle('text-indigo-600', match);
+              a.classList.toggle('dark:text-indigo-400', match);
+              a.classList.toggle('font-semibold', match);
+              a.classList.toggle('border-transparent', !match);
+            });
+          };
+          var headings = links
+            .map(function (a) { return document.getElementById(a.getAttribute('data-toc-link')); })
+            .filter(Boolean);
+          var obs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) setActive(entry.target.id);
+            });
+          }, { rootMargin: '-88px 0px -65% 0px', threshold: 0.1 });
+          headings.forEach(function (h) { obs.observe(h); });
+        })();
+      </script>
+    </aside>
+  )
+}

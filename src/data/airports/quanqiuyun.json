@@ -1,0 +1,184 @@
+{
+  "slug": "quanqiuyun",
+  "rank": 14,
+  "name": "全球云",
+  "platformKey": "全球云",
+  "docName": "全球云",
+  "docNo": 12,
+  "tier": "BGP 智能优化全系与独享专线",
+  "tagline": "全系标注 BGP 智能优化，覆盖 3 档不限时包、5 档周期方案及独享私人专线",
+  "shortLink": "/go/quanqiuyun/",
+  "reviewUrl": "/airport/reviews/quanqiuyun/",
+  "aff": {
+    "id": "全球云-03",
+    "codeNumber": "03",
+    "inviteCode": "jWOqQ0c8",
+    "url": "https://robin.gcvipaff.com/#/?code=jWOqQ0c8",
+    "host": "robin.gcvipaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥20/月起，120GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 20,
+    "minMonthlyTrafficGb": 120,
+    "minAnnualCny": 99,
+    "minAnnualMonthlyEqCny": 8.25,
+    "minAnnualTrafficGb": 59,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 100,
+    "minOneTimeTrafficGb": 100,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "BGP 多线",
+      "提供独享专线选项"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "需要 BGP 多线优化与大容量不限时包的用户",
+    "从 120GB 到 1.5TB 的各层级月付用户",
+    "有独享私人专线需求的高阶商业用户"
+  ],
+  "highlights": [
+    "提供 100GB/400GB/800GB 三档不限时包",
+    "月付 ¥20/月 120GB 起至 1.5TB/月",
+    "提供 ¥680/月 独享私人专线节点"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "BGP智能优化·不限时轻量包",
+      "priceText": "¥100 / one-time",
+      "priceCny": 100,
+      "cycle": "one-time",
+      "trafficText": "100GB",
+      "trafficGb": 100,
+      "reset": "不自动重置（官方宣称）",
+      "validity": "流量不过期，用完为止（官方宣称）",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "BGP智能优化·不限时标准包",
+      "priceText": "¥360 / one-time",
+      "priceCny": 360,
+      "cycle": "one-time",
+      "trafficText": "400GB",
+      "trafficGb": 400,
+      "reset": "不自动重置（官方宣称）",
+      "validity": "流量不过期，用完为止（官方宣称）",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "BGP智能优化·不限时大容量包",
+      "priceText": "¥700 / one-time",
+      "priceCny": 700,
+      "cycle": "one-time",
+      "trafficText": "800GB",
+      "trafficGb": 800,
+      "reset": "不自动重置（官方宣称）",
+      "validity": "流量不过期，用完为止（官方宣称）",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "轻量版",
+      "priceText": "¥99 / 年付（折合 ¥8.25/月）",
+      "priceCny": 99,
+      "cycle": "annual",
+      "trafficText": "59GB/月",
+      "trafficGb": 59,
+      "reset": "具体重置口径尚未核验",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "BGP智能优化·入门方案",
+      "priceText": "¥20 / 月付",
+      "priceCny": 20,
+      "cycle": "monthly",
+      "trafficText": "120GB/月",
+      "trafficGb": 120,
+      "reset": "具体重置口径尚未核验",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "BGP智能优化·进阶方案",
+      "priceText": "¥40 / 月付",
+      "priceCny": 40,
+      "cycle": "monthly",
+      "trafficText": "300GB/月",
+      "trafficGb": 300,
+      "reset": "具体重置口径尚未核验",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 7,
+      "name": "BGP智能优化·高端方案",
+      "priceText": "¥100 / 月付",
+      "priceCny": 100,
+      "cycle": "monthly",
+      "trafficText": "700GB/月",
+      "trafficGb": 700,
+      "reset": "具体重置口径尚未核验",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 8,
+      "name": "BGP智能优化·商业方案",
+      "priceText": "¥180 / 月付",
+      "priceCny": 180,
+      "cycle": "monthly",
+      "trafficText": "1.5TB/月",
+      "trafficGb": 1536,
+      "reset": "具体重置口径尚未核验",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 9,
+      "name": "独享私人专线节点",
+      "priceText": "¥680 / 月付",
+      "priceCny": 680,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "具体重置口径尚未核验",
+      "validity": "一个月",
+      "features": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import ArticleCard from '@/components/ArticleCard.astro';
+
+export async function getStaticPaths() {
+  const articles = (await getCollection('articles')).filter((a) => a.data.status === 'published');
+  const airports = (await getCollection('airports')).filter((a) => a.data.status === 'published');
+  const tagSet = new Set<string>();
+  articles.forEach((a) => a.data.tags.forEach((t) => tagSet.add(t)));
+  airports.forEach((a) => a.data.tags.forEach((t) => tagSet.add(t)));
+
+  return [...tagSet].map((tag) => ({
+    params: { tag },
+    props: {
+      tag,
+      matchedArticles: articles.filter((a) => a.data.tags.includes(tag)),
+      matchedAirports: airports.filter((a) => a.data.tags.includes(tag)),
+    },
+  }));
+}
+
+const { tag, matchedArticles, matchedAirports } = Astro.props;
+---
+
+<BaseLayout
+  title={`标签 #${tag} 相关文章与评测 | IT猫`}
+  description={`浏览 IT猫（itmao.blog）下与「${tag}」相关的全部深度文章与机场评测内容。`}
+  canonicalPath={`/tags/${encodeURIComponent(tag)}/`}
+>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <Breadcrumb
+      items={[
+        { name: '首页', url: '/' },
+        { name: `标签：#${tag}`, url: `/tags/${encodeURIComponent(tag)}/` },
+      ]}
+    />
+
+    <header class="mb-8 space-y-2">
+      <h1 class="text-3xl font-extrabold tracking-tight">标签：#{tag}</h1>
+      <p class="text-sm text-[var(--text-secondary)]">
+        共收录 {matchedArticles.length + matchedAirports.length} 篇相关内容。
+      </p>
+    </header>
+
+    {matchedArticles.length > 0 && (
+      <section class="mb-12">
+        <h2 class="text-xl font-bold mb-5">相关科技文章</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {matchedArticles.map((article) => (
+            <ArticleCard
+              title={article.data.title}
+              description={article.data.description}
+              href={`/technology/${article.id}/`}
+              category={article.data.category}
+              updatedAt={article.data.updatedAt}
+              readingMinutes={article.data.readingMinutes}
+              tags={article.data.tags}
+              cover={article.data.cover}
+              coverAlt={article.data.coverAlt}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+
+    {matchedAirports.length > 0 && (
+      <section>
+        <h2 class="text-xl font-bold mb-5">相关机场测评</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {matchedAirports.map((review) => (
+            <a href={`/airport/reviews/${review.data.airportSlug}/`} class="itmao-card p-5 block space-y-2">
+              <div class="text-xs font-mono text-indigo-600 dark:text-indigo-400">核查：{review.data.verifiedAt}</div>
+              <h3 class="text-base font-bold">{review.data.title}</h3>
+              <p class="text-xs text-[var(--text-secondary)] leading-relaxed">{review.data.description}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

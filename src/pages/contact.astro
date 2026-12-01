@@ -1,0 +1,47 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="联系我们：内容纠错、资料更新与商务沟通 | IT猫"
+  description="联系 IT猫（itmao.blog）编辑部提交科技资料勘误、机场套餐变更反馈或合规咨询。"
+  canonicalPath="/contact/"
+>
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-8">
+    <Breadcrumb items={[{ name: '首页', url: '/' }, { name: '联系我们', url: '/contact/' }]} />
+
+    <header class="space-y-3">
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">联系我们</h1>
+      <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+        如果您发现本站文章中的事实偏差、机场套餐价格或优惠码变动，或有版权与合规相关事宜，欢迎直接与 IT猫 编辑部取得联系。
+      </p>
+    </header>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+      <div class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 space-y-2">
+        <div class="text-xs font-mono text-indigo-600 dark:text-indigo-400">EDITORIAL &amp; CORRECTIONS</div>
+        <h2 class="text-lg font-bold">内容纠错与资料更新</h2>
+        <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+          请附上涉及页面 URL、变动详情及官方来源链接，我们将在核实后尽快更新并刷新核查日期。
+        </p>
+        <p class="text-sm font-mono font-semibold pt-1">
+          <a href={`mailto:${SITE.email}`} class="text-indigo-600 dark:text-indigo-400 hover:underline">{SITE.email}</a>
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 space-y-2">
+        <div class="text-xs font-mono text-cyan-600 dark:text-cyan-400">TRANSPARENCY &amp; POLICY</div>
+        <h2 class="text-lg font-bold">合规与推广咨询</h2>
+        <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+          本站不接受付费修改客观事实、不出售虚假榜单排名。有关商业合作的透明政策请先查阅：
+        </p>
+        <div class="text-sm pt-1 space-x-3">
+          <a href="/affiliate-disclosure/" class="text-indigo-600 dark:text-indigo-400 hover:underline">联盟推广披露</a>
+          <a href="/disclaimer/" class="text-indigo-600 dark:text-indigo-400 hover:underline">免责声明</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

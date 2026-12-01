@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.18" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.88" cy="0.78" r="0.55">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="84" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <g opacity="0.12" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200"/>
+    <path d="M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630"/>
+  </g>
+  <rect x="84" y="76" width="320" height="38" rx="19" fill="#0F172A" stroke="#10B981" stroke-opacity="0.55"/>
+  <text x="108" y="101" fill="#E2E8F0" font-family="Inter, monospace, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">COMPUTE ECOSYSTEM</text>
+  <text x="1116" y="101" text-anchor="end" fill="#94A3B8" font-family="Inter, PingFang SC, sans-serif" font-size="16" font-weight="600">IT猫 · itmao.blog</text>
+  <text x="84" y="246" fill="#F8FAFC" font-family="PingFang SC, Microsoft YaHei, Inter, sans-serif" font-size="60" font-weight="800">NVIDIA CUDA vs AMD ROCm</text>
+  <rect x="84" y="280" width="220" height="5" rx="2.5" fill="url(#line)"/>
+  <text x="84" y="346" fill="#CBD5E1" font-family="PingFang SC, Microsoft YaHei, Inter, sans-serif" font-size="24" font-weight="500">Instinct MI350 / MI400 与 Blackwell / Rubin 软硬件博弈</text>
+  
+    <g transform="translate(84, 430)">
+      <rect width="328" height="116" rx="18" fill="#0F172A" fill-opacity="0.82" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.5"/>
+      <text x="26" y="54" fill="#F8FAFC" font-family="Inter, JetBrains Mono, system-ui, sans-serif" font-size="34" font-weight="800">288GB</text>
+      <text x="26" y="88" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500">MI350 HBM3E 显存</text>
+    </g>
+    <g transform="translate(436, 430)">
+      <rect width="328" height="116" rx="18" fill="#0F172A" fill-opacity="0.82" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.5"/>
+      <text x="26" y="54" fill="#F8FAFC" font-family="Inter, JetBrains Mono, system-ui, sans-serif" font-size="34" font-weight="800">4M+</text>
+      <text x="26" y="88" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500">CUDA 开发者生态</text>
+    </g>
+    <g transform="translate(788, 430)">
+      <rect width="328" height="116" rx="18" fill="#0F172A" fill-opacity="0.82" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.5"/>
+      <text x="26" y="54" fill="#F8FAFC" font-family="Inter, JetBrains Mono, system-ui, sans-serif" font-size="34" font-weight="800">15–40%</text>
+      <text x="26" y="88" fill="#94A3B8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500">ROCm 推理 TCO 差幅</text>
+    </g>
+</svg>

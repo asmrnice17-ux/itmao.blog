@@ -1,0 +1,195 @@
+{
+  "slug": "weituyun",
+  "rank": 1,
+  "name": "唯兔云",
+  "platformKey": "唯兔云",
+  "docName": "唯兔云机场",
+  "docNo": 1,
+  "tier": "高性价比入门与多档位全覆盖",
+  "tagline": "低至 ¥14.9/月起步，提供 10 套覆盖年付、月付至永久不限时的灵活方案",
+  "shortLink": "/go/weituyun/",
+  "reviewUrl": "/airport/reviews/weituyun/",
+  "aff": {
+    "id": "唯兔云-03",
+    "codeNumber": "03",
+    "inviteCode": "CFsEsJmJ",
+    "url": "https://pygllc.v2yunvipaff.com/#/?code=CFsEsJmJ",
+    "host": "pygllc.v2yunvipaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥14.9/月起，100 GB / 月",
+    "coupon": "rabbit",
+    "couponNote": "官方标注优惠码：rabbit（实际折扣与有效期以官网结账页为准）",
+    "minMonthlyCny": 14.9,
+    "minMonthlyTrafficGb": 100,
+    "minAnnualCny": 79.9,
+    "minAnnualMonthlyEqCny": 6.66,
+    "minAnnualTrafficGb": 45,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 100,
+    "minOneTimeTrafficGb": 100,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "预算敏感新手",
+    "轻度至中重度月付用户",
+    "需要永久不限时备用流量包的用户"
+  ],
+  "highlights": [
+    "年付优惠低至 ¥79.9/年（折合 ¥6.66/月）",
+    "提供官方优惠码 rabbit",
+    "覆盖 100GB–1.4TB 月付及 100GB/200GB/500GB 永久包"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "年付超值套餐",
+      "priceText": "¥120 / 年付（折合 ¥10/月）",
+      "priceCny": 120,
+      "cycle": "annual",
+      "trafficText": "75GB/月",
+      "trafficGb": 75,
+      "reset": "每月重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "年付优惠套餐",
+      "priceText": "¥79.9 / 年付（折合 ¥6.66/月）",
+      "priceCny": 79.9,
+      "cycle": "annual",
+      "trafficText": "45GB/月",
+      "trafficGb": 45,
+      "reset": "每月重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "节假日限时月付套餐",
+      "priceText": "¥14.9 / 月付",
+      "priceCny": 14.9,
+      "cycle": "monthly",
+      "trafficText": "100GB/月",
+      "trafficGb": 100,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "精通版",
+      "priceText": "¥19.9 / 月付",
+      "priceCny": 19.9,
+      "cycle": "monthly",
+      "trafficText": "150GB/月",
+      "trafficGb": 150,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "流畅版",
+      "priceText": "¥29.9 / 月付",
+      "priceCny": 29.9,
+      "cycle": "monthly",
+      "trafficText": "200GB/月",
+      "trafficGb": 200,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "专业版",
+      "priceText": "¥59.9 / 月付",
+      "priceCny": 59.9,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 7,
+      "name": "超尊版",
+      "priceText": "¥119.9 / 月付",
+      "priceCny": 119.9,
+      "cycle": "monthly",
+      "trafficText": "1.4TB/月",
+      "trafficGb": 1434,
+      "reset": "每月重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 8,
+      "name": "永久不限时",
+      "priceText": "¥100 / one-time",
+      "priceCny": 100,
+      "cycle": "one-time",
+      "trafficText": "100GB",
+      "trafficGb": 100,
+      "reset": "不重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    },
+    {
+      "index": 9,
+      "name": "永久不限时",
+      "priceText": "¥160 / one-time",
+      "priceCny": 160,
+      "cycle": "one-time",
+      "trafficText": "200GB",
+      "trafficGb": 200,
+      "reset": "不重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    },
+    {
+      "index": 10,
+      "name": "永久不限时",
+      "priceText": "¥340 / one-time",
+      "priceCny": 340,
+      "cycle": "one-time",
+      "trafficText": "500GB",
+      "trafficGb": 500,
+      "reset": "不重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    }
+  ]
+}

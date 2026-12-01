@@ -1,0 +1,55 @@
+# IT猫 (itmao.blog) Robots & AI Crawler Policy — Updated 2026-12-01
+
+# Traditional Search Engines
+User-agent: Googlebot
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+# AI Search & Citation Bots (explicitly welcomed for GEO visibility)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+# Aggressive non-search scrapers blocked
+User-agent: Bytespider
+Disallow: /
+
+# Default rule
+User-agent: *
+Allow: /
+Disallow: /go/
+Disallow: /api/
+
+Sitemap: https://itmao.blog/sitemap.xml

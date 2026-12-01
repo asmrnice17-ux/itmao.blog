@@ -1,0 +1,61 @@
+{
+  "updatedAt": "2026-12-01",
+  "scoringWeights": {
+    "searchDemand": 25,
+    "trendMomentum": 20,
+    "rankingFeasibility": 20,
+    "sourceAvailability": 15,
+    "evergreenValue": 10,
+    "brandFit": 10
+  },
+  "backlog": [
+    {
+      "slug": "mihomo-sing-box-rule-routing-guide",
+      "title": "Mihomo 与 sing-box 分流规则实战：AI 平台、流媒体与国内直连配置详解",
+      "category": "guides",
+      "primaryKeyword": "sing-box 分流规则",
+      "score": 91,
+      "status": "research"
+    },
+    {
+      "slug": "iphone-18-standard-launch-tracker-2027",
+      "title": "iPhone 18 标准版与 iPhone 18e 2027 春季发布追踪：值得等还是买 18 Pro？",
+      "category": "apple",
+      "primaryKeyword": "iPhone 18 标准版对比 18 Pro",
+      "score": 89,
+      "status": "research"
+    },
+    {
+      "slug": "nvidia-rubin-ultra-2027-roadmap-analysis",
+      "title": "从 Vera Rubin 到 Rubin Ultra：2027 AI 算力机架能耗与液冷架构前瞻",
+      "category": "nvidia",
+      "primaryKeyword": "NVIDIA Rubin Ultra",
+      "score": 87,
+      "status": "research"
+    },
+    {
+      "slug": "gta-6-pc-hardware-upgrade-guide-2027",
+      "title": "备战 GTA 6 PC 版：2027 主流显卡与多核 CPU 装机预算分析",
+      "category": "gaming",
+      "primaryKeyword": "GTA 6 PC 装机配置",
+      "score": 90,
+      "status": "research"
+    },
+    {
+      "slug": "one-time-traffic-airports-comparison-2026",
+      "title": "不限时流量包机场横向拆解：15 家一次性流量方案单 GB 成本排行榜",
+      "category": "guides",
+      "primaryKeyword": "不限时流量包机场推荐",
+      "score": 93,
+      "status": "research"
+    },
+    {
+      "slug": "ai-browser-agents-security-privacy-2026",
+      "title": "AI 浏览器与桌面 Agent 安全边界解析：权限沙箱、提示注入与防护实践",
+      "category": "ai",
+      "primaryKeyword": "AI 浏览器安全",
+      "score": 84,
+      "status": "research"
+    }
+  ]
+}

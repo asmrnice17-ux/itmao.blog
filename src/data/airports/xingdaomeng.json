@@ -1,0 +1,183 @@
+{
+  "slug": "xingdaomeng",
+  "rank": 13,
+  "name": "星岛梦",
+  "platformKey": "星岛梦",
+  "docName": "星岛梦",
+  "docNo": 10,
+  "tier": "永久不限时三档与全周期矩阵",
+  "tagline": "拥有 9 套完整方案，永久不限时包覆盖 100GB/300GB/1TB 三档，附带优惠码 xingdaomeng",
+  "shortLink": "/go/xingdaomeng/",
+  "reviewUrl": "/airport/reviews/xingdaomeng/",
+  "aff": {
+    "id": "星岛梦-03",
+    "codeNumber": "03",
+    "inviteCode": "wY4A3FI3",
+    "url": "https://kfccbb.xingdaomeng.com/#/?code=wY4A3FI3",
+    "host": "kfccbb.xingdaomeng.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥25/月起，150GB/月",
+    "coupon": "xingdaomeng",
+    "couponNote": "官方标注优惠码：xingdaomeng（实际折扣与有效期以官网结账页为准）",
+    "minMonthlyCny": 25,
+    "minMonthlyTrafficGb": 150,
+    "minAnnualCny": 96,
+    "minAnnualMonthlyEqCny": 8,
+    "minAnnualTrafficGb": 60,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 100,
+    "minOneTimeTrafficGb": 100,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "暂无可靠数据"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "重点寻找多档位永久不限时包的用户",
+    "需要月付/年付/定制全覆盖的用户",
+    "按购买日重置偏好的长期使用者"
+  ],
+  "highlights": [
+    "提供官方优惠码 xingdaomeng",
+    "不限时包覆盖 100GB/300GB/1TB 三档",
+    "月付 150GB–1TB 梯度清晰，支持定制"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "星岛梦·贴心小包",
+      "priceText": "¥96 / 年付（折合 ¥8/月）",
+      "priceCny": 96,
+      "cycle": "annual",
+      "trafficText": "60GB/月",
+      "trafficGb": 60,
+      "reset": "每月按购买日自动重置",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "星岛梦·超量150G",
+      "priceText": "¥25 / 月付",
+      "priceCny": 25,
+      "cycle": "monthly",
+      "trafficText": "150GB/月",
+      "trafficGb": 150,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "星岛梦·澎湃300G",
+      "priceText": "¥50 / 月付",
+      "priceCny": 50,
+      "cycle": "monthly",
+      "trafficText": "300GB/月",
+      "trafficGb": 300,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "星岛梦·闪光500G",
+      "priceText": "¥70 / 月付",
+      "priceCny": 70,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "星岛梦·旗舰1T版",
+      "priceText": "¥130 / 月付",
+      "priceCny": 130,
+      "cycle": "monthly",
+      "trafficText": "1.0TB/月",
+      "trafficGb": 1024,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "星岛梦·永久不限时100",
+      "priceText": "¥100 / one-time",
+      "priceCny": 100,
+      "cycle": "one-time",
+      "trafficText": "100GB",
+      "trafficGb": 100,
+      "reset": "不自动重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    },
+    {
+      "index": 7,
+      "name": "星岛梦·永久不限时300",
+      "priceText": "¥300 / one-time",
+      "priceCny": 300,
+      "cycle": "one-time",
+      "trafficText": "300GB",
+      "trafficGb": 300,
+      "reset": "不自动重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    },
+    {
+      "index": 8,
+      "name": "星岛梦·永久不限时1TB",
+      "priceText": "¥600 / one-time",
+      "priceCny": 600,
+      "cycle": "one-time",
+      "trafficText": "1.0TB",
+      "trafficGb": 1024,
+      "reset": "不自动重置",
+      "validity": "流量不过期，用完为止",
+      "features": null
+    },
+    {
+      "index": 9,
+      "name": "星岛梦·定制套餐",
+      "priceText": "¥680 / 月付",
+      "priceCny": 680,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "每月按购买日自动重置",
+      "validity": "一个月",
+      "features": null
+    }
+  ]
+}

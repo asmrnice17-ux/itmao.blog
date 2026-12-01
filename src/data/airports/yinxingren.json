@@ -1,0 +1,155 @@
+{
+  "slug": "yinxingren",
+  "rank": 20,
+  "name": "隐形人",
+  "platformKey": "隐形人",
+  "docName": "隐形人",
+  "docNo": 19,
+  "tier": "全链路 IEPL 专线与开发者/流媒体解锁",
+  "tagline": "官方标注全 IEPL 专线、1× 倍率，明确覆盖 GitHub Copilot / Hugging Face 与多地区流媒体解锁",
+  "shortLink": "/go/yinxingren/",
+  "reviewUrl": "/airport/reviews/yinxingren/",
+  "aff": {
+    "id": "隐形人-03",
+    "codeNumber": "03",
+    "inviteCode": "GuHRvdSq",
+    "url": "https://rabbit.invisibleaff.com/#/?code=GuHRvdSq",
+    "host": "rabbit.invisibleaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥24/月起，144GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 24,
+    "minMonthlyTrafficGb": 144,
+    "minAnnualCny": 109,
+    "minAnnualMonthlyEqCny": 9.08,
+    "minAnnualTrafficGb": 80,
+    "hasOneTimePlan": false,
+    "minOneTimeCny": null,
+    "minOneTimeTrafficGb": null,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "IEPL 专线",
+      "BGP 多线",
+      "提供独享专线选项"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "Netflix",
+      "Disney+",
+      "ChatGPT",
+      "TikTok",
+      "GitHub Copilot",
+      "Hugging Face",
+      "Prime Video",
+      "BBC / Abema / TVer"
+    ],
+    "deviceLimit": "官方标注不限设备数",
+    "speedLimit": "官方标注不限速（部分套餐标注单节点峰值最高 2.5Gbps）",
+    "multiplier": "官方标注全节点 1× 倍率",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "开发者（ChatGPT / GitHub Copilot / Hugging Face）",
+    "日英美多平台流媒体观众（Netflix / Prime / BBC / Abema / TVer）",
+    "大流量跨境电商及独享带宽商业团队"
+  ],
+  "highlights": [
+    "白银纪元 ¥24/月 144GB 起，全系标注 1× 倍率、不限速不限设备",
+    "明确标注支持 GitHub Copilot / Hugging Face 及多区流媒体",
+    "最高提供 1.6TB/月 及 ¥680/月 王者定制独享专线"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "星耀风暴 365天不熄",
+      "priceText": "¥109 / 年付（折合 ¥9.08/月）",
+      "priceCny": 109,
+      "cycle": "annual",
+      "trafficText": "80GB/月",
+      "trafficGb": 80,
+      "reset": "购买日起算，每 30 天自动重置",
+      "validity": "一年",
+      "features": "全 IEPL 专线，低延迟，单节点峰值最高 2.5Gbps；全节点 1× 倍率，晚高峰不限速；原生 IP，解锁 Netflix/Disney+/ChatGPT/TikTok；不限设备数"
+    },
+    {
+      "index": 2,
+      "name": "隐形人 白银纪元",
+      "priceText": "¥24 / 月付",
+      "priceCny": 24,
+      "cycle": "monthly",
+      "trafficText": "144GB/月",
+      "trafficGb": 144,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "多链路即时优化 + 全链路专线，节点统一 1× 倍率；原生 IP 解锁 Netflix/Prime Video/BBC/Abema/TVer；支持 ChatGPT/GitHub Copilot/Hugging Face；不限速，不限设备数"
+    },
+    {
+      "index": 3,
+      "name": "隐形人 黄金序列",
+      "priceText": "¥48 / 月付",
+      "priceCny": 48,
+      "cycle": "monthly",
+      "trafficText": "360GB/月",
+      "trafficGb": 360,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "BGP 三网智能优化 + 纯专线出口，晚高峰稳定；4K 秒开，8K 播放；不限速，不限设备数"
+    },
+    {
+      "index": 4,
+      "name": "隐形人 铂金至臻",
+      "priceText": "¥105 / 月付",
+      "priceCny": 105,
+      "cycle": "monthly",
+      "trafficText": "750GB/月",
+      "trafficGb": 750,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "BGP 多线融合调度 + 专线级出口，带宽充足，全节点 1× 倍率；4K/8K 流媒体；适合高频网络使用；不限速，不限设备数"
+    },
+    {
+      "index": 5,
+      "name": "隐形人 钻石穹顶",
+      "priceText": "¥185 / 月付",
+      "priceCny": 185,
+      "cycle": "monthly",
+      "trafficText": "1.6TB/月",
+      "trafficGb": 1638,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "企业级 BGP 智能路由 + 专线出口，全程不限速，节点流量不放大；适合团队、跨境电商、大流量下载；8K 多设备同时播放；不限设备数"
+    },
+    {
+      "index": 6,
+      "name": "王者定制版",
+      "priceText": "¥680 / 月付",
+      "priceCny": 680,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月",
+      "features": "独享专线带宽，全程不限速，适合跨境企业商业业务；不限设备数"
+    }
+  ]
+}

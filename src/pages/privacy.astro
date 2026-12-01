@@ -1,0 +1,39 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="隐私政策（Privacy Policy）| IT猫"
+  description="IT猫（itmao.blog）隐私政策：说明本地主题偏好存储、无 PII 的短链点击统计与第三方链接隐私边界。"
+  canonicalPath="/privacy/"
+>
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-8">
+    <Breadcrumb items={[{ name: '首页', url: '/' }, { name: '隐私政策', url: '/privacy/' }]} />
+
+    <header class="space-y-2">
+      <h1 class="text-3xl font-extrabold tracking-tight">隐私政策</h1>
+      <p class="text-xs text-[var(--text-muted)]">生效与更新日期：{SITE.verifiedDate}</p>
+    </header>
+
+    <div class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-6 sm:p-8 space-y-5 text-sm text-[var(--text-secondary)] leading-relaxed">
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-[var(--text-primary)]">1. 最小化数据原则</h2>
+        <p>IT猫（itmao.blog）是纯静态优先的科技资讯与评测网站，不提供账号注册，不要求用户提交姓名、手机号、邮箱或支付信息。</p>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-[var(--text-primary)]">2. 本地浏览器存储（LocalStorage）</h2>
+        <p>本站仅使用浏览器本地存储键 <code class="px-1 py-0.5 rounded bg-[var(--bg-subtle)]">itmao-theme</code> 记住您的深色/浅色视觉主题偏好，该信息完全留在您的设备本地，不会上传至服务器。</p>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-[var(--text-primary)]">3. 站内短链接统计</h2>
+        <p>当您点击 <code class="px-1 py-0.5 rounded bg-[var(--bg-subtle)]">/go/&lt;slug&gt;/</code> 跳转链接时，边缘函数仅记录匿名化聚合指标（目标机场标识、来源页面路径、国家/地区代码与点击时间戳），不记录或存储您的个人身份信息（PII）或跨站追踪 Cookie。</p>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-[var(--text-primary)]">4. 第三方网站</h2>
+        <p>点击外部官网链接后，您将离开 itmao.blog 进入第三方服务商网站。第三方网站的隐私与数据收集行为不受本政策约束，建议您在注册或购买前自行审阅对应服务的隐私条款。</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

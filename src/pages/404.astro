@@ -1,0 +1,34 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="页面未找到（404）| IT猫"
+  description="您访问的页面不存在或已迁移，可返回 IT猫 首页、机场排行榜或使用站内搜索查找所需内容。"
+  canonicalPath="/404.html"
+  noindex={true}
+>
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-24 text-center space-y-6">
+    <div class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-mono font-bold bg-indigo-500/12 text-indigo-600 dark:text-indigo-300 border border-indigo-500/20">
+      ERROR 404 · PAGE NOT FOUND
+    </div>
+    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">抱歉，您访问的页面未找到</h1>
+    <p class="text-sm sm:text-base text-[var(--text-secondary)] max-w-xl mx-auto leading-relaxed">
+      该链接可能已过期、拼写有误，或内容已归并至对应专题频道。您可以从下方快速返回核心入口。
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+      <a href="/" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 transition-colors">
+        返回 IT猫 首页
+      </a>
+      <a href="/airport/ranking/" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--bg-surface)] border border-[var(--border-hairline)] hover:border-[var(--border-strong)] transition-colors">
+        20 家机场排行榜
+      </a>
+      <a href="/technology/" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--bg-surface)] border border-[var(--border-hairline)] hover:border-[var(--border-strong)] transition-colors">
+        科技深度专题
+      </a>
+      <a href="/search/" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--bg-surface)] border border-[var(--border-hairline)] hover:border-[var(--border-strong)] transition-colors">
+        站内搜索
+      </a>
+    </div>
+  </div>
+</BaseLayout>

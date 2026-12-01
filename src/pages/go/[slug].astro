@@ -1,0 +1,73 @@
+---
+import { getAllAirports } from '@/data/airports';
+
+export function getStaticPaths() {
+  return getAllAirports().map((airport) => ({
+    params: { slug: airport.slug },
+    props: { airport },
+  }));
+}
+
+const { airport } = Astro.props;
+const targetUrl = airport.aff.url;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>正在前往 {airport.name} 官方入口 | IT猫</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="refresh" content={`0;url=${targetUrl}`} />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, -apple-system, "PingFang SC", sans-serif;
+        background: #07090f;
+        color: #f1f5f9;
+        padding: 1.5rem;
+      }
+      .box {
+        max-width: 440px;
+        width: 100%;
+        padding: 2rem;
+        border-radius: 1rem;
+        background: #0f172a;
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        text-align: center;
+      }
+      a.btn {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.7rem 1.4rem;
+        border-radius: 0.75rem;
+        background: #4f46e5;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      p { color: #94a3b8; font-size: 0.9rem; line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <main class="box">
+      <h1 style="font-size:1.25rem;margin:0 0 0.5rem;">正在前往 {airport.name}</h1>
+      <p>您正在通过 IT猫 站内短链接（<code>{airport.shortLink}</code>）跳转至受白名单校验的官方推广入口。</p>
+      <a class="btn" href={targetUrl} rel="sponsored noopener noreferrer">若未自动跳转，请点此访问</a>
+      <p style="margin-top:1rem;font-size:0.78rem;">
+        <a href={airport.reviewUrl} style="color:#818cf8;">返回 {airport.name} 评测页</a> ·
+        <a href="/affiliate-disclosure/" style="color:#818cf8;">联盟推广披露</a>
+      </p>
+    </main>
+    <script is:inline define:vars={{ targetUrl }}>
+      try {
+        window.location.replace(targetUrl);
+      } catch (e) {}
+    </script>
+  </body>
+</html>

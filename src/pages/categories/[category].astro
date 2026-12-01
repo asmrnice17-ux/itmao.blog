@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import ArticleCard from '@/components/ArticleCard.astro';
+import { CATEGORIES, type CategoryMeta } from '@/data/site';
+
+export async function getStaticPaths() {
+  const articles = (await getCollection('articles')).filter((a) => a.data.status === 'published');
+  return Object.values(CATEGORIES).map((cat) => ({
+    params: { category: cat.slug },
+    props: {
+      cat,
+      articles: articles.filter((a) => a.data.category === cat.slug),
+    },
+  }));
+}
+
+const { cat, articles } = Astro.props as { cat: CategoryMeta; articles: Awaited<ReturnType<typeof getCollection<'articles'>>> };
+---
+
+<BaseLayout
+  title={`${cat.name}分类归档 | IT猫`}
+  description={`IT猫 ${cat.name} 分类下的全部原创深度文章与资料核验内容。`}
+  canonicalPath={`/categories/${cat.slug}/`}
+>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <Breadcrumb
+      items={[
+        { name: '首页', url: '/' },
+        { name: '科技资讯', url: '/technology/' },
+        { name: `分类：${cat.name}`, url: `/categories/${cat.slug}/` },
+      ]}
+    />
+
+    <header class="max-w-3xl space-y-3 mb-8">
+      <h1 class="text-3xl font-extrabold tracking-tight">分类归档：{cat.name}</h1>
+      <p class="text-sm text-[var(--text-secondary)]">{cat.description}</p>
+      <a href={cat.hubUrl} class="inline-block text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+        前往 {cat.name} 专题主页 →
+      </a>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {
+        articles.map((article) => (
+          <ArticleCard
+            title={article.data.title}
+            description={article.data.description}
+            href={`/technology/${article.id}/`}
+            category={article.data.category}
+            updatedAt={article.data.updatedAt}
+            readingMinutes={article.data.readingMinutes}
+            tags={article.data.tags}
+            cover={article.data.cover}
+            coverAlt={article.data.coverAlt}
+          />
+        ))
+      }
+    </div>
+  </div>
+</BaseLayout>

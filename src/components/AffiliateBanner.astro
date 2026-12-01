@@ -1,0 +1,13 @@
+---
+export interface Props {
+  verifiedAt?: string;
+}
+const { verifiedAt = '2026-12-01' } = Astro.props;
+---
+
+<div class="rounded-2xl border border-amber-500/25 bg-amber-500/8 px-4 py-3.5 text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+  <strong class="text-[var(--text-primary)]">透明披露与核查声明：</strong>
+  本页中标有「前往官网」或站内短链 <code class="px-1 py-0.5 rounded bg-[var(--bg-subtle)] text-xs">/go/*</code> 的入口包含联盟推广参数（详见
+  <a href="/affiliate-disclosure/" class="underline text-indigo-600 dark:text-indigo-400">联盟推广披露</a>）。
+  所有套餐价格、流量与线路参数均依据 <strong>{verifiedAt}</strong> 公开可查资料整理；未提供可靠数据的项目均如实标注「暂无可靠数据」，不伪造实测跑分或虚假评分。
+</div>

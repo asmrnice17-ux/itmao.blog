@@ -1,0 +1,106 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import ArticleCard from '@/components/ArticleCard.astro';
+import { CATEGORIES } from '@/data/site';
+import { buildItemListSchema } from '@/utils/seo';
+
+const articles = (await getCollection('articles'))
+  .filter((a) => a.data.status === 'published')
+  .sort((a, b) => b.data.updatedAt.localeCompare(a.data.updatedAt));
+
+const listSchema = buildItemListSchema(
+  'IT猫科技深度文章总览',
+  articles.map((a) => ({
+    name: a.data.title,
+    url: `/technology/${a.id}/`,
+    description: a.data.description,
+  }))
+);
+---
+
+<BaseLayout
+  title="科技资讯与深度分析：AI、NVIDIA、Apple、航天与游戏专题 | IT猫"
+  description="汇聚 IT猫 原创科技深度分析，覆盖 NVIDIA Vera Rubin、Apple iPhone 18 与 M6、SpaceX 星舰与 xAI、GTA 6 及 AI Agent 编程与网络协议。"
+  canonicalPath="/technology/"
+  schemas={[listSchema]}
+>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <Breadcrumb items={[{ name: '首页', url: '/' }, { name: '科技资讯', url: '/technology/' }]} />
+
+    <header class="max-w-3xl space-y-3 mb-8">
+      <span class="inline-flex px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/12 text-indigo-600 dark:text-indigo-300 border border-indigo-500/20">
+        深度研究 · 多源交叉核查
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">科技资讯与深度专题</h1>
+      <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+        不追逐碎片化水文。每篇深度长文均基于官方发布、技术白皮书与多方权威信源交叉核实，并明确标注资料核查日期。
+      </p>
+    </header>
+
+    <!-- Category Filter Pills -->
+    <div class="flex flex-wrap gap-2 mb-8" role="group" aria-label="按分类筛选科技文章">
+      <button type="button" data-cat="all" class="tech-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white cursor-pointer">
+        全部 ({articles.length})
+      </button>
+      {
+        Object.values(CATEGORIES).map((c) => {
+          const cnt = articles.filter((a) => a.data.category === c.slug).length;
+          return (
+            <button
+              type="button"
+              data-cat={c.slug}
+              class="tech-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] cursor-pointer"
+            >
+              {c.shortName} ({cnt})
+            </button>
+          );
+        })
+      }
+    </div>
+
+    <div id="tech-articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {
+        articles.map((article) => (
+          <div class="tech-article-item" data-category={article.data.category}>
+            <ArticleCard
+              title={article.data.title}
+              description={article.data.description}
+              href={`/technology/${article.id}/`}
+              category={article.data.category}
+              updatedAt={article.data.updatedAt}
+              readingMinutes={article.data.readingMinutes}
+              tags={article.data.tags}
+              cover={article.data.cover}
+              coverAlt={article.data.coverAlt}
+            />
+          </div>
+        ))
+      }
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var btns = Array.prototype.slice.call(document.querySelectorAll('.tech-filter-btn'));
+      var items = Array.prototype.slice.call(document.querySelectorAll('.tech-article-item'));
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cat = btn.getAttribute('data-cat');
+          items.forEach(function (el) {
+            var match = cat === 'all' || el.getAttribute('data-category') === cat;
+            el.classList.toggle('hidden', !match);
+          });
+          btns.forEach(function (b) {
+            var act = b === btn;
+            b.classList.toggle('bg-indigo-600', act);
+            b.classList.toggle('text-white', act);
+            b.classList.toggle('bg-[var(--bg-surface)]', !act);
+            b.classList.toggle('text-[var(--text-secondary)]', !act);
+          });
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

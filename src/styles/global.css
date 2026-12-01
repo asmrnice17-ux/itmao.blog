@@ -1,0 +1,208 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-elevated: rgba(255, 255, 255, 0.84);
+  --bg-subtle: #f1f5f9;
+  --border-hairline: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(79, 70, 229, 0.28);
+  --text-primary: #0b0f19;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-indigo: #4f46e5;
+  --accent-violet: #7c3aed;
+  --accent-cyan: #0ea5e9;
+  --spotlight-color: rgba(79, 70, 229, 0.08);
+}
+
+.dark {
+  --bg-page: #07090f;
+  --bg-surface: #0d1220;
+  --bg-elevated: rgba(15, 23, 42, 0.72);
+  --bg-subtle: #11182b;
+  --border-hairline: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(129, 140, 248, 0.36);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent-indigo: #818cf8;
+  --accent-violet: #a78bfa;
+  --accent-cyan: #38bdf8;
+  --spotlight-color: rgba(129, 140, 248, 0.14);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  overflow-x: clip;
+}
+
+/* Subtle architectural grid background */
+.itmao-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--border-hairline) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-hairline) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Glass surface */
+.itmao-glass {
+  background: var(--bg-elevated);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-hairline);
+}
+
+/* Tech gradient text */
+.itmao-gradient-text {
+  background: linear-gradient(115deg, #4f46e5 0%, #7c3aed 48%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.dark .itmao-gradient-text {
+  background: linear-gradient(115deg, #a5b4fc 0%, #c4b5fd 48%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Interactive spotlight card */
+.itmao-card {
+  position: relative;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 1rem;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.itmao-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight-color), transparent 60%);
+}
+.itmao-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: 0 18px 40px -24px rgba(79, 70, 229, 0.35);
+}
+.itmao-card:hover::before {
+  opacity: 1;
+}
+
+/* Hero ambient orb animations */
+@keyframes floatSlow {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(18px, -14px, 0) scale(1.06); }
+}
+.animate-float-slow {
+  animation: floatSlow 12s ease-in-out infinite;
+}
+
+/* Scroll reveal (visible by default for SEO & no-JS; enhanced progressively when JS adds .js-anim) */
+.reveal-item {
+  opacity: 1;
+  transform: none;
+}
+.js-anim .reveal-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.js-anim .reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reading progress bar */
+#reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  z-index: 60;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed, #0ea5e9);
+  transition: width 0.08s linear;
+}
+
+/* Article prose refinement */
+.itmao-prose {
+  color: var(--text-primary);
+  line-height: 1.85;
+  font-size: 1.03rem;
+}
+.itmao-prose h2 {
+  scroll-margin-top: 5.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  border-bottom: 1px solid var(--border-hairline);
+  padding-bottom: 0.5rem;
+  margin-top: 2.5rem;
+}
+.itmao-prose h3 {
+  scroll-margin-top: 5.5rem;
+  font-weight: 600;
+}
+.itmao-prose table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.itmao-prose thead th {
+  background: var(--bg-subtle);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 1px solid var(--border-hairline);
+  white-space: nowrap;
+}
+.itmao-prose tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--border-hairline);
+  min-width: 100px;
+}
+.itmao-prose blockquote {
+  border-left: 3px solid var(--accent-indigo);
+  background: var(--bg-subtle);
+  padding: 0.9rem 1.2rem;
+  border-radius: 0 0.75rem 0.75rem 0;
+  font-style: normal;
+}
+
+/* Respect prefers-reduced-motion strictly */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .itmao-card,
+  .js-anim .reveal-item {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

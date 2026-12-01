@@ -1,0 +1,155 @@
+{
+  "slug": "lingdong",
+  "rank": 19,
+  "name": "灵动",
+  "platformKey": "灵动",
+  "docName": "灵动",
+  "docNo": 18,
+  "tier": "全系 IEPL 优化线路与清晰参数披露",
+  "tagline": "从 ¥20/月 100GB 起步全系标注 IEPL 优化线路、1.0 倍率、港台日新美节点与 SS 协议",
+  "shortLink": "/go/lingdong/",
+  "reviewUrl": "/airport/reviews/lingdong/",
+  "aff": {
+    "id": "灵动-03",
+    "codeNumber": "03",
+    "inviteCode": "aVlvQcU7",
+    "url": "https://rabbit.lingdongaff.com/#/?code=aVlvQcU7",
+    "host": "rabbit.lingdongaff.com"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥20/月起，100GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 20,
+    "minMonthlyTrafficGb": 100,
+    "minAnnualCny": 99,
+    "minAnnualMonthlyEqCny": 8.25,
+    "minAnnualTrafficGb": 70,
+    "hasOneTimePlan": true,
+    "minOneTimeCny": 199,
+    "minOneTimeTrafficGb": 150,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付",
+      "不限时流量包"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "IEPL 专线"
+    ],
+    "protocols": [
+      "Shadowsocks (SS)"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "ChatGPT",
+      "Claude"
+    ],
+    "deviceLimit": "官方标注不限设备数",
+    "speedLimit": "官方标注不限速",
+    "multiplier": "官方标注全节点 1× 倍率",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "看重全系 IEPL 专线与参数透明的新手/进阶用户",
+    "ChatGPT / Claude 与流媒体日常使用者",
+    "多设备不限速稳定主力需求"
+  ],
+  "highlights": [
+    "全系 6 套方案均标注 IEPL 线路、1.0 倍率、不限速与不限设备数",
+    "明确披露港台日新美核心节点与 Shadowsocks 协议",
+    "提供 ¥99/年穿云包及 ¥199/150GB 闲云永久包"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "灵动·拂风",
+      "priceText": "¥20 / 月付",
+      "priceCny": 20,
+      "cycle": "monthly",
+      "trafficText": "100GB/月",
+      "trafficGb": 100,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "IEPL 优化线路；1.0 倍率，不限速；香港/台湾/日本/新加坡/美国节点；支持 Netflix/Disney+/YouTube 和 ChatGPT/Claude；SS 协议，不限设备数；适合轻度用户、新手"
+    },
+    {
+      "index": 2,
+      "name": "灵动·驭浪",
+      "priceText": "¥50 / 月付",
+      "priceCny": 50,
+      "cycle": "monthly",
+      "trafficText": "300GB/月",
+      "trafficGb": 300,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "IEPL 优化线路，改善高峰期连接；1.0 倍率，不限速；多地区节点；流媒体和 ChatGPT/Claude；SS 协议，不限设备数；适合日常办公、影音、社交娱乐"
+    },
+    {
+      "index": 3,
+      "name": "灵动·破晓",
+      "priceText": "¥100 / 月付",
+      "priceCny": 100,
+      "cycle": "monthly",
+      "trafficText": "700GB/月",
+      "trafficGb": 700,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "IEPL 专线；1.0 倍率，不限速，适合大文件下载；超清流媒体和 ChatGPT/Claude；SS 协议，不限设备数；适合 AI 工具和中高频使用"
+    },
+    {
+      "index": 4,
+      "name": "灵动·凌霄",
+      "priceText": "¥180 / 月付",
+      "priceCny": 180,
+      "cycle": "monthly",
+      "trafficText": "1.5TB/月",
+      "trafficGb": 1536,
+      "reset": "每月重置（以官网为准）",
+      "validity": "一个月（可选月付/季付/半年付/年付）",
+      "features": "IEPL 优化线路；1.0 倍率，不限速；流媒体和 ChatGPT/Claude；SS 协议，不限设备数；适合 AI 深度使用、专业办公、重度用户"
+    },
+    {
+      "index": 5,
+      "name": "灵动·穿云",
+      "priceText": "¥99 / 年付（折合 ¥8.25/月）",
+      "priceCny": 99,
+      "cycle": "annual",
+      "trafficText": "70GB/月",
+      "trafficGb": 70,
+      "reset": "每 30 天自动刷新流量",
+      "validity": "一年",
+      "features": "IEPL 专线；全节点 1.0 倍率，不限速；兼容 Netflix/YouTube/ChatGPT/Claude；SS 协议，不限设备数；适合长期使用、经济实惠"
+    },
+    {
+      "index": 6,
+      "name": "灵动·闲云（小流量包）",
+      "priceText": "¥199 / one-time",
+      "priceCny": 199,
+      "cycle": "one-time",
+      "trafficText": "150GB",
+      "trafficGb": 150,
+      "reset": "不按月清零",
+      "validity": "流量永久有效，用完为止",
+      "features": "IEPL 优化线路；全节点 1.0 倍率，不限速；支持流媒体和 ChatGPT/Claude；适合偶尔使用、出海备用"
+    }
+  ]
+}

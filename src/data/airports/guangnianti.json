@@ -1,0 +1,146 @@
+{
+  "slug": "guangnianti",
+  "rank": 16,
+  "name": "光年梯",
+  "platformKey": "光年梯",
+  "docName": "光年梯",
+  "docNo": 14,
+  "tier": "¥18/月 110GB 亲民梯度与独享专线",
+  "tagline": "年付 ¥89/年、月付 ¥18/月 110GB 起步，兼顾个人高性价比与独享专线需求",
+  "shortLink": "/go/guangnianti/",
+  "reviewUrl": "/airport/reviews/guangnianti/",
+  "aff": {
+    "id": "光年梯-03",
+    "codeNumber": "03",
+    "inviteCode": "11hfvACE",
+    "url": "https://gnt001.gntvipaff.cc/#/?code=11hfvACE",
+    "host": "gnt001.gntvipaff.cc"
+  },
+  "officialNote": "价格、节点与可用性均以官方最新公告为准，本站仅整理公开套餐资料，未进行虚构测速。",
+  "verifiedAt": "2026-12-01",
+  "testedInHouse": false,
+  "pricing": {
+    "startPriceText": "¥18/月起，110GB/月",
+    "coupon": null,
+    "couponNote": "以官网实时活动为准",
+    "minMonthlyCny": 18,
+    "minMonthlyTrafficGb": 110,
+    "minAnnualCny": 89,
+    "minAnnualMonthlyEqCny": 7.42,
+    "minAnnualTrafficGb": 50,
+    "hasOneTimePlan": false,
+    "minOneTimeCny": null,
+    "minOneTimeTrafficGb": null,
+    "hasQuarterlyPlan": false,
+    "cyclesAvailable": [
+      "年付",
+      "月付"
+    ]
+  },
+  "specs": {
+    "lines": [
+      "提供独享专线选项"
+    ],
+    "protocols": [
+      "暂无可靠数据"
+    ],
+    "regions": [
+      "暂无可靠数据"
+    ],
+    "clients": [
+      "暂无可靠数据（需以官网订阅格式为准）"
+    ],
+    "unlocks": [
+      "暂无可靠数据"
+    ],
+    "deviceLimit": "暂无可靠数据",
+    "speedLimit": "暂无可靠数据",
+    "multiplier": "暂无可靠数据",
+    "foundedYear": "暂无可靠数据",
+    "operatorLocation": "暂无可靠数据"
+  },
+  "bestFor": [
+    "预算型月付/年付入门用户",
+    "110GB–900GB 日常及重度流量用户",
+    "需要独享私人专线节点的商业用户"
+  ],
+  "highlights": [
+    "年付限时套餐 ¥89/年（折合 ¥7.42/月）",
+    "入门版 ¥18/月提供 110GB 流量",
+    "涵盖至 900GB/月 及 ¥680/月 独享专线"
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "name": "年付限时套餐",
+      "priceText": "¥89 / 年付（折合 ¥7.42/月）",
+      "priceCny": 89,
+      "cycle": "annual",
+      "trafficText": "50GB/月",
+      "trafficGb": 50,
+      "reset": "按购买日起每30天更新流量（官方宣称）",
+      "validity": "一年",
+      "features": null
+    },
+    {
+      "index": 2,
+      "name": "光年梯 入门版",
+      "priceText": "¥18 / 月付",
+      "priceCny": 18,
+      "cycle": "monthly",
+      "trafficText": "110GB/月",
+      "trafficGb": 110,
+      "reset": "具体重置口径尚未核验；卡片仅标示季付及以上按购买日起算每30天自动重置（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 3,
+      "name": "光年梯 晋级版",
+      "priceText": "¥34 / 月付",
+      "priceCny": 34,
+      "cycle": "monthly",
+      "trafficText": "220GB/月",
+      "trafficGb": 220,
+      "reset": "具体重置口径尚未核验；卡片仅标示季付及以上按购买日起算每30天自动重置（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 4,
+      "name": "光年梯 专业版",
+      "priceText": "¥68 / 月付",
+      "priceCny": 68,
+      "cycle": "monthly",
+      "trafficText": "450GB/月",
+      "trafficGb": 450,
+      "reset": "具体重置口径尚未核验；卡片仅标示季付及以上按购买日起算每30天自动重置（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 5,
+      "name": "光年梯 至尊版",
+      "priceText": "¥130 / 月付",
+      "priceCny": 130,
+      "cycle": "monthly",
+      "trafficText": "900GB/月",
+      "trafficGb": 900,
+      "reset": "具体重置口径尚未核验；卡片仅标示季付及以上按购买日起算每30天自动重置（官方宣称）",
+      "validity": "一个月",
+      "features": null
+    },
+    {
+      "index": 6,
+      "name": "独享私人专线节点",
+      "priceText": "¥680 / 月付",
+      "priceCny": 680,
+      "cycle": "monthly",
+      "trafficText": "500GB/月",
+      "trafficGb": 500,
+      "reset": "具体重置口径尚未核验",
+      "validity": "一个月",
+      "features": null
+    }
+  ]
+}
